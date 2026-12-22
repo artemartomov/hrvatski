@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хорватский: конспект и словарь</title>
+<meta name="claude:search" content="Учебный конспект хорватского языка с двумя вкладками: грамматика по темам и словарь на несколько сотен слов. В грамматике правила, таблицы окончаний, примеры с переводом и исключения; в словаре слова по частям речи и смысловым группам, с поиском и режимом самопроверки. Похоже на интерактивный учебник или карточки для заучивания, оформлено в цветах Адриатики и хорватской шаховницы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1722);--ink:light-dark(#0f2333,#e8eff5);--mute:light-dark(#4f6475,#9fb1c0);--blue:light-dark(#0a5aa3,#5aa8ec);--deep:#08365f;--red:light-dark(#d2172a,#ff5a62);--card:light-dark(#f3f7fb,#122332);--line:light-dark(#d8e2ea,#233849);--hl:light-dark(#fff1f1,#3a1c22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff;position:relative}
+.chk{height:10px;background:conic-gradient(#d2172a 25%,#fff 0 50%,#d2172a 0 75%,#fff 0) 0 0/10px 10px}
+.hin{max-width:1240px;margin:auto;padding:14px max(5vw,16px) 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+header h1{font-size:clamp(22px,3.2vw,34px);font-weight:700}
+.sea{width:clamp(90px,11vw,130px);height:auto;margin-bottom:-2px}
+nav.tabs{max-width:1240px;margin:auto;padding:0 max(5vw,16px);display:flex;gap:6px}
+nav.tabs button{background:transparent;border:0;color:#cfe2f3;padding:10px 20px;min-height:44px;border-radius:12px 12px 0 0;font-weight:700;font-size:17px}
+nav.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+@media(max-width:560px){.sea{display:none}.hin{grid-template-columns:1fr}nav.tabs button{flex:1;padding:12px 8px}}
+</style>
+<header>
+  <div class="chk"></div>
+  <div class="hin">
+    <div>
+      <h1>Hrvatski: конспект и словарь</h1>
+    </div>
+    <svg class="sea" viewBox="0 0 210 120" aria-hidden="true">
+      <circle cx="160" cy="34" r="20" fill="#ffcf4a"/>
+      <path d="M0 78 Q30 50 62 70 T120 62 L120 90 L0 90Z" fill="#2f7d4f"/>
+      <path d="M70 90 L70 48 L88 48 L88 90Z" fill="#f2e4c9"/><path d="M66 50 L79 34 L92 50Z" fill="#c8553d"/>
+      <rect x="76" y="58" width="6" height="9" fill="#08365f"/>
+      <path d="M0 88 Q26 80 52 88 T105 88 T158 88 T210 88 V120 H0Z" fill="#1d7fc9"/>
+      <path d="M0 100 Q26 93 52 100 T105 100 T158 100 T210 100 V120 H0Z" fill="#0f62a6"/>
+      <path d="M140 84 L176 84 L170 92 L146 92Z" fill="#fff"/><path d="M158 84 V60 L174 82Z" fill="#fff"/>
+    </svg>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-g" aria-selected="true" data-v="gramatika">Грамматика</button>
+    <button role="tab" id="tab-d" aria-selected="false" data-v="rjecnik">Словарь</button>
+  </nav>
+</header>
+
+<style>
+.wrap{max-width:1240px;margin:auto;padding:24px max(5vw,16px) 64px}
+#gram{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px}
+.side{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;padding-right:6px}
+.side h4{margin:18px 0 6px;font-size:13px;color:var(--mute);font-weight:700}
+.side h4:first-child{margin-top:0}
+.side a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3}
+.side a:hover{background:var(--card)}
+.side a.on{background:var(--blue);color:#fff}
+@media(max-width:900px){#gram{grid-template-columns:1fr;gap:0}.side{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;max-height:none;padding:10px 0;margin:0 -4px;border-bottom:1px solid var(--line)}.side h4{display:none}.side a{flex:none;background:var(--card);padding:9px 12px}}
+sec{display:block}
+.topic{padding:8px 0 36px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.topic h2{font-size:clamp(22px,3vw,30px);margin-bottom:6px}
+.topic .lead{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.topic h3{font-size:17px;margin:24px 0 10px;color:var(--blue)}
+.topic p{max-width:72ch;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:6px 0 14px;font-size:15.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-size:13.5px;color:var(--mute);font-weight:700}
+td b,.ex b{color:var(--ink)}
+.e{color:var(--red);font-weight:700}
+.ex{background:var(--card);border-radius:14px;padding:10px 16px;margin:10px 0 14px}
+.ex p{margin:6px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 18px}
+.ex p span{color:var(--mute)}
+@media(max-width:600px){.ex p{grid-template-columns:1fr;gap:0}}
+.note,.warn,.add{border-radius:14px;padding:12px 16px;margin:12px 0;max-width:820px}
+.note{border:2px solid var(--blue)}
+.warn{background:var(--hl);border-left:5px solid var(--red)}
+.add{border:1.5px dashed var(--line)}
+.add::before{content:"Дополнение";display:block;font-size:13px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.warn::before{content:"Исключения и ловушки";display:block;font-size:13px;font-weight:700;color:var(--red);margin-bottom:2px}
+.note p,.warn p,.add p{margin:4px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 24px}
+.pill{display:inline-block;background:var(--card);border-radius:999px;padding:2px 10px;margin:3px 4px 3px 0;font-size:15px}
+.legend{font-size:14px;color:var(--mute);margin:0 0 20px}
+@media(max-width:600px){table{font-size:14px}th,td{padding:7px 6px}}
+</style>
+
+<main class="wrap">
+<section id="gram">
+<aside class="side" id="side">
+  <h4>Глагол</h4>
+  <a href="#biti">Глагол biti</a>
+  <a href="#prezent">Настоящее время</a>
+  <a href="#klitike">Порядок слов, se</a>
+  <a href="#perfekt">Прошедшее и будущее</a>
+  <a href="#imperativ">Повелительное</a>
+  <a href="#vid">Вид глагола</a>
+  <h4>Существительное и падежи</h4>
+  <a href="#mnozina">Множественное число</a>
+  <a href="#padezi">Падежи: обзор</a>
+  <a href="#genitiv">Генитив</a>
+  <a href="#lokativ">Локатив</a>
+  <a href="#akuzativ">Аккузатив</a>
+  <a href="#instrumental">Инструментал: s / sa</a>
+  <a href="#prijedlozi">Предлоги kod, k, za…</a>
+  <h4>Прилагательное и местоимения</h4>
+  <a href="#pridjevi">Прилагательные</a>
+  <a href="#komparativ">Сравнительная степень</a>
+  <a href="#zamjenice">Местоимения</a>
+  <a href="#prisvojni">Притяжательные: -ov, -in, -ski</a>
+  <h4>Числа и время</h4>
+  <a href="#brojevi">Счёт: 1, 2–4, 5+</a>
+  <a href="#datumi">Порядковые и даты</a>
+  <a href="#vrijeme">Часы, частота, сезоны</a>
+  <h4>Предложение и речь</h4>
+  <a href="#recenica">Союзы da, iako, nego</a>
+  <a href="#evo">Evo + генитив</a>
+  <a href="#narjecja">Наречия и сербизмы</a>
+  <a href="#izrazi">Разговорные фразы</a>
+</aside>
+
+<div>
+
+<!-- BITI -->
+<article class="topic" id="biti">
+<h2>Глагол biti — «быть»</h2>
+<p class="lead">В хорватском связка «есть» не опускается: <b>Ja sam kod kuće</b> — «Я дома». У biti три формы в настоящем времени.</p>
+<div class="cols">
+<div><h3>Краткая форма</h3>
+<table><tr><th></th><th>ед. ч.</th><th>мн. ч.</th></tr>
+<tr><td>1</td><td>ja <b>sam</b></td><td>mi <b>smo</b></td></tr>
+<tr><td>2</td><td>ti <b>si</b></td><td>vi <b>ste</b></td></tr>
+<tr><td>3</td><td>on, ona, ono <b>je</b></td><td>oni, one, ona <b>su</b></td></tr></table></div>
+<div><h3>Отрицательная форма</h3>
+<table><tr><th></th><th>ед. ч.</th><th>мн. ч.</th></tr>
+<tr><td>1</td><td><b>nisam</b></td><td><b>nismo</b></td></tr>
+<tr><td>2</td><td><b>nisi</b></td><td><b>niste</b></td></tr>
+<tr><td>3</td><td><b>nije</b></td><td><b>nisu</b></td></tr></table></div>
+<div><h3>Долгая (ударная) форма</h3>
+<table><tr><th></th><th>ед. ч.</th><th>мн. ч.</th></tr>
+<tr><td>1</td><td><b>jesam</b></td><td><b>jesmo</b></td></tr>
+<tr><td>2</td><td><b>jesi</b></td><td><b>jeste</b></td></tr>
+<tr><td>3</td><td><b>je (jest)</b></td><td><b>jesu</b></td></tr></table></div>
+</div>
+<div class="note"><p><b>Когда какая форма.</b> Краткая — в обычном утверждении, она безударная и не может стоять первой в предложении. Долгая — в вопросе с <b>li</b> и в коротком ответе «да, есть». Отрицательная пишется слитно: <b>nisam</b>, а не «ne sam».</p></div>
+<div class="ex">
+<p><b>Kako ste? — Dobro smo. Nismo loše.</b><span>Как вы? — Хорошо. Неплохо.</span></p>
+<p><b>Ti si kod kuće? — Da, ja sam kod kuće.</b><span>Ты дома? — Да, я дома.</span></p>
+<p><b>Jesi li (ti) kod kuće? — Da, jesam.</b><span>Ты дома? — Да.</span></p>
+<p><b>Jeste li (vi) u Splitu? — Da, jesmo.</b><span>Вы в Сплите? — Да.</span></p>
+<p><b>Je li danas toplo? — Da, jest / je.</b><span>Сегодня тепло? — Да.</span></p>
+</div>
+<h3>Вопрос: je li / jesi li против da li</h3>
+<p>Литературный хорватский вопрос строится так: <b>долгая форма + li</b> (<b>Jesi li sretan?</b>). Конструкция <b>Da li si sretan?</b> — разговорная и типично сербская; в Хорватии её поймут, но в письменной речи лучше избегать.</p>
+<div class="add"><p>С любым другим глаголом схема та же: глагол + li. <b>Znaš li o tome?</b> — «Ты знаешь об этом?», <b>Imate li vremena?</b> — «У вас есть время?». Вместо <b>Da li znaš…</b> говорите <b>Znaš li…</b></p></div>
+<h3>Biti в трёх временах</h3>
+<table><tr><th>Время</th><th>Пример</th><th>Перевод</th></tr>
+<tr><td>Презент</td><td><b>Mi smo kod kuće.</b></td><td>Мы дома.</td></tr>
+<tr><td>Перфект</td><td><b>Mi smo bili u konobi.</b> / <b>Bio sam kod kuće.</b></td><td>Мы были в таверне. / Я был дома.</td></tr>
+<tr><td>Футур</td><td><b>Mi ćemo biti kod kuće.</b> = <b>Bit ću kod kuće.</b></td><td>Мы будем дома. / Я буду дома.</td></tr></table>
+</article>
+
+<!-- PREZENT -->
+<article class="topic" id="prezent">
+<h2>Настоящее время (презент)</h2>
+<p class="lead">Все глаголы делятся на группы по окончанию первого лица: <b>-am, -im, -em, -jem, -ujem</b>. Зная форму «ja …», можно спрягать весь глагол.</p>
+<div class="scroll"><table>
+<tr><th></th><th>-am<br>znati</th><th>-im<br>govoriti</th><th>-em<br>kazati</th><th>-jem<br>piti</th><th>-ujem<br>putovati</th></tr>
+<tr><td>ja</td><td>zn<span class="e">am</span></td><td>govor<span class="e">im</span></td><td>kaž<span class="e">em</span></td><td>pi<span class="e">jem</span></td><td>put<span class="e">ujem</span></td></tr>
+<tr><td>ti</td><td>zn<span class="e">aš</span></td><td>govor<span class="e">iš</span></td><td>kaž<span class="e">eš</span></td><td>pi<span class="e">ješ</span></td><td>put<span class="e">uješ</span></td></tr>
+<tr><td>on/ona</td><td>zn<span class="e">a</span></td><td>govor<span class="e">i</span></td><td>kaž<span class="e">e</span></td><td>pi<span class="e">je</span></td><td>put<span class="e">uje</span></td></tr>
+<tr><td>mi</td><td>zn<span class="e">amo</span></td><td>govor<span class="e">imo</span></td><td>kaž<span class="e">emo</span></td><td>pi<span class="e">jemo</span></td><td>put<span class="e">ujemo</span></td></tr>
+<tr><td>vi</td><td>zn<span class="e">ate</span></td><td>govor<span class="e">ite</span></td><td>kaž<span class="e">ete</span></td><td>pi<span class="e">jete</span></td><td>put<span class="e">ujete</span></td></tr>
+<tr><td>oni</td><td>zn<span class="e">aju</span></td><td>govor<span class="e">e</span></td><td>kaž<span class="e">u</span></td><td>pi<span class="e">ju</span></td><td>put<span class="e">uju</span></td></tr>
+</table></div>
+<div class="note"><p>Обратите внимание на 3-е лицо мн. ч.: у группы -im оно на <b>-e</b> (<b>oni govore, misle, rade</b>), у группы -em — на <b>-u</b> (<b>oni kažu, idu, jedu</b>).</p></div>
+<h3>Какие глаголы в какой группе</h3>
+<table>
+<tr><th>Группа</th><th>Глаголы из конспекта</th></tr>
+<tr><td><b>-am</b></td><td>znati, imati, nemati, pitati, pričati, kuhati, gledati, plivati, plaćati, vraćati se, sjećati se, vježbati</td></tr>
+<tr><td><b>-im</b></td><td>misliti, govoriti, kasniti, raditi, učiti, žuriti (se), družiti se, pamtiti, platiti; на -jeti: živjeti → <b>živim</b>, voljeti → <b>volim</b>, željeti → <b>želim</b>, vidjeti → <b>vidim</b>; на -čati: trčati → <b>trčim</b></td></tr>
+<tr><td><b>-em</b></td><td>kazati → <b>kažem</b>, slati → <b>šaljem</b>, brisati → <b>brišem</b>, ići → <b>idem</b>, jesti → <b>jedem</b>, donijeti → <b>donesem</b>, poslati → <b>pošaljem</b>, odabrati → <b>odaberem</b>, izabrati → <b>izaberem</b>, zvati se → <b>zovem se</b>, reći → <b>rečem</b></td></tr>
+<tr><td><b>-jem</b></td><td>piti → <b>pijem</b>, čuti → <b>čujem</b>, razumjeti → <b>razumijem</b></td></tr>
+<tr><td><b>-ujem</b></td><td>putovati → <b>putujem</b>, prijateljevati → <b>prijateljujem</b>, kupovati → <b>kupujem</b>, posjećivati → <b>posjećujem</b></td></tr>
+</table>
+<div class="add">
+<p><b>Как угадать группу по инфинитиву:</b></p>
+<p>• <b>-iti</b> → почти всегда <b>-im</b> (misliti — mislim).</p>
+<p>• <b>-jeti</b> → обычно <b>-im</b> (živjeti — živim), но razumjeti → razumijem.</p>
+<p>• <b>-ovati / -evati / -ivati</b> → <b>-ujem</b> (putovati — putujem, posjećivati — posjećujem).</p>
+<p>• <b>-ati</b> → обычно <b>-am</b>; но если корень меняется (z→ž, s→š, sl→šalj), то <b>-em</b>: kazati — kažem, pisati — pišem.</p>
+<p>• <b>-ći</b> → <b>-em</b>: ići — idem, reći — rečem, moći — mogu (особый случай: <b>mogu, možeš, može…, mogu</b>).</p>
+</div>
+<div class="warn">
+<p><b>stajati → stojim</b> (а не «stajam»), <b>trčati → trčim</b>.</p>
+<p><b>razumjeti → razumijem</b>: в отличие от других глаголов на -jeti.</p>
+<p>Отрицание: обычно <b>ne</b> + глагол (<b>ne znam</b>), но <b>imati → nemam</b>, <b>biti → nisam</b>, <b>htjeti → neću</b> — слитно.</p>
+</div>
+<div class="ex">
+<p><b>Kasnim 10 minuta.</b><span>Я опаздываю на 10 минут.</span></p>
+<p><b>Ja pijem kavu dva puta dnevno.</b><span>Я пью кофе два раза в день.</span></p>
+</div>
+</article>
+
+<!-- KLITIKE -->
+<article class="topic" id="klitike">
+<h2>Возвратные глаголы и порядок слов</h2>
+<p class="lead">Короткие безударные слова (<b>sam, si, je, smo, ste, su, ću, se, li, me, te, ga, ih</b>) называются клитиками. Главное правило: клитика стоит <b>на втором месте</b> в предложении.</p>
+<h3>Zvati se — называться, зваться</h3>
+<div class="ex">
+<p><b>Kako se zoveš? — Zovem se Artem.</b><span>Как тебя зовут? — Меня зовут Артём.</span></p>
+<p><b>Moj dečko se zove Artem.</b><span>Моего парня зовут Артём.</span></p>
+<p><b>Kako se zove ova plaža?</b><span>Как называется этот пляж?</span></p>
+<p><b>Kako se zovete, ponovite, molim?</b><span>Как вас зовут, повторите, пожалуйста?</span></p>
+<p><b>Ne znam kako se (oni) zovu.</b><span>Не знаю, как их зовут.</span></p>
+</div>
+<h3>Одна мысль — три порядка слов</h3>
+<p>Первым может стоять что угодно: местоимение, глагол или обстоятельство. Клитика <b>se</b> всё равно встаёт вторым элементом.</p>
+<div class="ex">
+<p><b>Ja <span class="e">se</span> vraćam kući jako kasno.</b><span>Я возвращаюсь домой очень поздно.</span></p>
+<p><b>Vraćam <span class="e">se</span> kući jako kasno.</b><span>(то же, без местоимения)</span></p>
+<p><b>Jako kasno <span class="e">se</span> vraćam kući.</b><span>(акцент на «поздно»)</span></p>
+<p><b>Ja <span class="e">sam se</span> vratila kući kasno.</b><span>Я вернулась домой поздно.</span></p>
+<p><b>Vratila <span class="e">sam se</span> kući kasno.</b><span></span></p>
+<p><b>Kasno <span class="e">sam se</span> vratila kući.</b><span></span></p>
+<p><b>Ova <span class="e">je</span> opcija dobra.</b> = <b>Ova opcija je dobra.</b><span>Этот вариант хороший.</span></p>
+</div>
+<div class="add">
+<p><b>Если клитик несколько</b>, их порядок фиксирован: <b>li</b> → формы biti/htjeti (sam, si, ću…) → местоимения (mi, ti, ga, ih…) → <b>se</b> → <b>je</b> в самом конце.</p>
+<p><b>Jesi li se vratio?</b> · <b>Vratio sam se.</b> · <b>Vratila se je</b> → обычно сокращают до <b>Vratila se.</b></p>
+<p>«Первым местом» может быть целая группа слов: <b>Moj dečko</b> <span class="e">se</span> zove Artem.</p>
+</div>
+<p>Другие возвратные глаголы из конспекта: <span class="pill">družiti se — družim se</span><span class="pill">vraćati se / vratiti se</span><span class="pill">sjećati se / sjetiti se</span><span class="pill">žuriti se</span><span class="pill">bojati se</span></p>
+</article>
+
+<!-- PERFEKT FUTUR -->
+<article class="topic" id="perfekt">
+<h2>Прошедшее (перфект), будущее (футур), кондиционал</h2>
+<p class="lead">Все три времени строятся одинаково: вспомогательный глагол + форма основного глагола.</p>
+<h3>Перфект = biti (краткая форма) + причастие на -o / -la</h3>
+<table><tr><th>Инфинитив</th><th>он</th><th>она</th><th>оно</th><th>они</th></tr>
+<tr><td>biti</td><td><b>bio</b></td><td>bila</td><td>bilo</td><td>bili / bile</td></tr>
+<tr><td>piti</td><td><b>pio</b></td><td>pila</td><td>pilo</td><td>pili</td></tr>
+<tr><td>čitati</td><td><b>čitao</b></td><td>čitala</td><td>čitalo</td><td>čitali</td></tr>
+<tr><td>ići</td><td><b>išao</b></td><td>išla</td><td>išlo</td><td>išli</td></tr>
+<tr><td>doći</td><td><b>došao</b></td><td>došla</td><td>došlo</td><td>došli</td></tr>
+<tr><td>reći</td><td><b>rekao</b></td><td>rekla</td><td>reklo</td><td>rekli</td></tr>
+<tr><td>moći</td><td><b>mogao</b></td><td>mogla</td><td>moglo</td><td>mogli</td></tr>
+<tr><td>jesti</td><td><b>jeo</b></td><td>jela</td><td>jelo</td><td>jeli</td></tr>
+</table>
+<div class="add"><p>Мужской род получает <b>-o</b> вместо ожидаемого «-l»: čita-l → <b>čitao</b>. Женский — <b>-la</b>. Отрицание через <b>nisam</b>: <b>Nisam bio tamo.</b> Вопрос: <b>Jesi li bio u Zagrebu? — Jesam / Nisam.</b></p></div>
+<div class="ex">
+<p><b>Mi smo popili kavu. = Popili smo kavu.</b><span>Мы выпили кофе.</span></p>
+<p><b>Kolumbo je otkrio Ameriku.</b><span>Колумб открыл Америку.</span></p>
+<p><b>Počeo sam vježbati kad sam imao 15 godina.</b><span>Я начал заниматься, когда мне было 15.</span></p>
+<p><b>Počeo sam vježbati sa 15 godina.</b><span>Я начал заниматься в 15 лет.</span></p>
+</div>
+<h3>Футур = ću, ćeš, će, ćemo, ćete, će + инфинитив</h3>
+<table><tr><th>Местоимение первым</th><th>Глагол первым</th></tr>
+<tr><td><b>Ja ću biti kod kuće.</b></td><td><b>Bit ću kod kuće.</b></td></tr>
+<tr><td><b>Mi ćemo popiti kavu kasnije.</b></td><td><b>Popit ćemo kavu kasnije.</b></td></tr>
+<tr><td><b>Ja ću reći kasnije.</b></td><td><b>Reći ću kasnije.</b></td></tr></table>
+<div class="note"><p>Если глагол стоит перед <b>ću</b>, у инфинитива на <b>-ti</b> отпадает <b>-i</b> и пишется раздельно: <b>bit ću, popit ćemo</b>. Глаголы на <b>-ći</b> не меняются: <b>reći ću, doći ću</b>.</p></div>
+<div class="add"><p>Отрицание: <b>neću, nećeš, neće…</b> — <b>Neću doći.</b> Вопрос: <b>Hoćeš li doći?</b> — «Ты придёшь?»</p></div>
+<h3>Кондиционал = bih, bi, bi, bismo, biste, bi + причастие</h3>
+<div class="ex">
+<p><b>Želio bih kavu. / Željela bih kavu.</b><span>Я хотел(а) бы кофе (вежливая просьба).</span></p>
+<p><b>Učimo hrvatski da bismo razumjeli Hrvate.</b><span>Мы учим хорватский, чтобы понимать хорватов.</span></p>
+</div>
+<p>Подробнее о <b>da bismo</b> — в теме <a href="#recenica">«Союзы»</a>.</p>
+</article>
+
+<!-- IMPERATIV -->
+<article class="topic" id="imperativ">
+<h2>Повелительное наклонение (императив)</h2>
+<p class="lead">Две формы: на «ты» и на «вы» (+ <b>-te</b>). Образуется от 3-го лица мн. ч. презента.</p>
+<table><tr><th>oni (презент)</th><th>Правило</th><th>ты</th><th>вы</th></tr>
+<tr><td>znaju, pitaju</td><td>-aju → <b>-aj</b></td><td><b>pitaj</b></td><td>pitajte</td></tr>
+<tr><td>govore, kupe</td><td>-e → <b>-i</b></td><td><b>govori, kupi</b></td><td>govorite, kupite</td></tr>
+<tr><td>kažu, pošalju</td><td>-u → <b>-i</b></td><td><b>kaži, pošalji</b></td><td>kažite, pošaljite</td></tr>
+<tr><td>piju</td><td>-ju → <b>-j</b></td><td><b>pij</b></td><td>pijte</td></tr>
+<tr><td>putuju</td><td>-uju → <b>-uj</b></td><td><b>putuj</b></td><td>putujte</td></tr></table>
+<h3>Глаголы на -ći</h3>
+<table><tr><th>Инфинитив</th><th>ты</th><th>вы</th><th>Пример</th></tr>
+<tr><td>doći</td><td><b>dođi</b></td><td>dođite</td><td>Dođi malo ranije! — Приходи чуть раньше!</td></tr>
+<tr><td>ući</td><td><b>uđi</b></td><td>uđite</td><td>Uđi slobodno! — Заходи, не стесняйся!</td></tr>
+<tr><td>reći</td><td><b>reci</b></td><td>recite</td><td>Reci mi! — Скажи мне!</td></tr>
+<tr><td>ići</td><td><b>idi</b></td><td>idite</td><td>Idi kući! — Иди домой!</td></tr></table>
+<div class="note"><p><b>reći</b>: oni reku (rek-) + i → k меняется на c → <b>reci</b>. Так же <b>pomoći → pomozi</b>.</p></div>
+<div class="ex">
+<p><b>Možeš li doći malo ranije? → Dođi malo ranije!</b><span>Можешь прийти чуть раньше? → Приходи раньше!</span></p>
+<p><b>Možete slobodno ući! → Uđi slobodno!</b><span>Можете смело заходить! → Заходи!</span></p>
+<p><b>Pošalji mi poruku!</b><span>Пришли мне сообщение!</span></p>
+<p><b>Donesite moje dokumente!</b><span>Принесите мои документы!</span></p>
+</div>
+<div class="add"><p>Запрет: <b>nemoj / nemojte + инфинитив</b>. <b>Nemoj kasniti!</b> — «Не опаздывай!», <b>Nemojte zaboraviti!</b> — «Не забудьте!»</p></div>
+</article>
+
+<!-- VID -->
+<article class="topic" id="vid">
+<h2>Вид глагола: пары несовершенный / совершенный</h2>
+<p class="lead">Как и в русском: несовершенный вид — процесс или повторение, совершенный — однократный результат.</p>
+<table><tr><th>Несов. (процесс)</th><th>Сов. (результат)</th><th>Значение</th></tr>
+<tr><td>plaćati — plaćam</td><td>platiti — platim</td><td>платить / заплатить</td></tr>
+<tr><td>vraćati se — vraćam se</td><td>vratiti se — vratim se</td><td>возвращаться / вернуться</td></tr>
+<tr><td>pamtiti — pamtim</td><td>zapamtiti — zapamtim</td><td>помнить / запомнить</td></tr>
+<tr><td>sjećati se — sjećam se</td><td>sjetiti se — sjetim se</td><td>вспоминать / вспомнить</td></tr>
+<tr><td>piti — pijem</td><td>popiti — popijem</td><td>пить / выпить</td></tr>
+<tr><td>kupovati — kupujem</td><td>kupiti — kupim</td><td>покупать / купить</td></tr>
+<tr><td>dolaziti — dolazim</td><td>doći — dođem</td><td>приходить / прийти</td></tr>
+<tr><td>donositi — donosim</td><td>donijeti — donesem</td><td>приносить / принести</td></tr>
+<tr><td>raspravljati — raspravljam</td><td>raspraviti — raspravim</td><td>обсуждать / обсудить</td></tr>
+<tr><td>odlučivati — odlučujem</td><td>odlučiti — odlučim</td><td>решать / решить</td></tr></table>
+<div class="ex">
+<p><b>Kako plaćate? — Gotovinom ili karticom.</b><span>Как будете платить? — Наличными или картой.</span></p>
+<p><b>Ja dolazim u 6. mjesecu.</b><span>Я приезжаю в июне.</span></p>
+</div>
+<div class="warn"><p>Презент совершенного вида (<b>dođem, kupim, platim</b>) <b>не значит «сейчас»</b> и не значит будущее, как в русском «приду». Его используют почти только после <b>da, ako, kad</b>: <b>Idem u trgovinu da kupim hranu.</b> · <b>Kad dođem, nazvat ću te.</b> Для будущего нужен футур: <b>Doći ću.</b></p></div>
+<div class="add"><p><b>odlučiti = donijeti odluku</b> — «принять решение». <b>riješiti problem / zadaću</b> — «решить проблему / задачу» (не путать: odlučiti — сделать выбор, riješiti — найти решение).</p></div>
+</article>
+
+<!-- MNOZINA -->
+<article class="topic" id="mnozina">
+<h2>Множественное число существительных</h2>
+<p class="lead">Базовое правило: м. р. <b>-i</b>, ж. р. <b>-e</b>, ср. р. <b>-a</b>.</p>
+<table><tr><th>Род</th><th>Ед. ч.</th><th>Мн. ч.</th></tr>
+<tr><td>м. р.</td><td>prozor</td><td>prozor<span class="e">i</span></td></tr>
+<tr><td>ж. р.</td><td>meduza</td><td>meduz<span class="e">e</span></td></tr>
+<tr><td>ср. р.</td><td>putovanje</td><td>putovanj<span class="e">a</span></td></tr></table>
+<h3>Мужской род: три особых случая</h3>
+<p><b>1. Длинное множественное число.</b> Односложные слова добавляют <b>-ov-</b>, а после мягких согласных (c, č, ć, dž, đ, j, lj, nj, š, ž) — <b>-ev-</b>.</p>
+<div class="cols">
+<div class="ex"><p><b>vrt → vrtovi</b><span>сад</span></p><p><b>grad → gradovi</b><span>город</span></p><p><b>stan → stanovi</b><span>квартира</span></p><p><b>trg → trgovi</b><span>площадь</span></p><p><b>zid → zidovi</b><span>стена</span></p></div>
+<div class="ex"><p><b>ključ → ključevi</b><span>ключ</span></p><p><b>puž → puževi</b><span>улитка</span></p><p><b>miš → miševi</b><span>мышь</span></p><p><b>noj → nojevi</b><span>страус</span></p></div>
+</div>
+<div class="warn"><p>Односложные, но <b>без</b> -ov-: dan → <b>dani</b>, zub → <b>zubi</b>, prst → <b>prsti</b>, gost → <b>gosti</b>, keks → <b>keksi</b>, konj → <b>konji</b>.</p><p>Некоторые двусложные на -ak тоже берут -ov-: ručak → <b>ručkovi</b>, trošak → <b>troškovi</b>.</p></div>
+<p><b>2. Беглое «a».</b> Гласная <b>a</b> в последнем слоге исчезает во всех формах, кроме именительного ед. ч.</p>
+<div class="ex"><p><b>stranac → stranci</b><span>иностранец</span></p><p><b>muškarac → muškarci</b> (род. п.: muškarca)<span>мужчина</span></p><p><b>Ukrajinac → Ukrajinci</b><span>украинец</span></p><p><b>znanac → znanci</b><span>знакомый</span></p><p><b>pas → psi</b><span>собака</span></p></div>
+<p><b>3. Сибиляризация.</b> Перед окончанием <b>-i</b> согласные k, g, h меняются: <b>k → c, g → z, h → s</b>.</p>
+<table><tr><th>Замена</th><th>Примеры</th></tr>
+<tr><td>k → c</td><td>otok → oto<span class="e">c</span>i, liječnik → liječni<span class="e">c</span>i, poznanik → poznani<span class="e">c</span>i</td></tr>
+<tr><td>g → z</td><td>psiholog → psiholo<span class="e">z</span>i, razlog → razlo<span class="e">z</span>i</td></tr>
+<tr><td>h → s</td><td>orah → ora<span class="e">s</span>i</td></tr></table>
+<div class="add"><p>Правила складываются: <b>trening → treninzi</b> (g→z), <b>Hajduk → Hajduci</b>. Во фразе из конспекта: <b>Obožavam treninge snage, takvi treninzi umaraju.</b> — «Обожаю силовые тренировки, такие тренировки утомляют».</p></div>
+<h3>Национальности на -anin / -in</h3>
+<p>Суффикс <b>-in</b> во множественном числе отпадает:</p>
+<div class="ex"><p><b>Srbin → Srbi, Bugarin → Bugari</b><span>серб, болгарин</span></p><p><b>Kanađanin → Kanađani, Splićanin → Splićani</b><span>канадец, житель Сплита</span></p><p><b>građanin → građani, državljanin → državljani</b><span>горожанин, гражданин</span></p></div>
+<h3>Неправильные формы</h3>
+<table><tr><th>Ед. ч.</th><th>Мн. ч.</th><th></th></tr>
+<tr><td>dijete</td><td><b>djeca</b></td><td>ребёнок — дети</td></tr>
+<tr><td>brat</td><td><b>braća</b></td><td>брат — братья</td></tr>
+<tr><td>čovjek</td><td><b>ljudi</b></td><td>человек — люди</td></tr>
+<tr><td>ime</td><td><b>imena</b></td><td>имя — имена</td></tr>
+<tr><td>riječ (ж. р.)</td><td><b>riječi</b></td><td>слово — слова</td></tr>
+<tr><td>stvar (ж. р.)</td><td><b>stvari</b></td><td>вещь — вещи</td></tr>
+<tr><td>kći / kćerka</td><td><b>kćeri / kćerke</b></td><td>дочь (вин. п.: imam kćer)</td></tr></table>
+<div class="note"><p><b>Только множественное число</b> (как русские «брюки», «очки»):</p><p>ж. р.: <b>hlače, traperice, naočale, novine</b> → <b>Gdje su moje naočale?</b></p><p>ср. р.: <b>vrata, usta, pluća, leđa</b> → <b>Vrata su otvorena.</b></p></div>
+</article>
+
+<!-- PADEZI -->
+<article class="topic" id="padezi">
+<h2>Падежи: общая карта</h2>
+<p class="lead">В хорватском семь падежей. Эта таблица — опора для следующих тем.</p>
+<div class="add"><p>Таблица собрана для ориентира. Датив (D) и вокатив (V) в конспекте пока не разбирались.</p></div>
+<div class="scroll"><table>
+<tr><th>Падеж</th><th>Вопрос</th><th>м. р.</th><th>ж. р.</th><th>ср. р.</th><th>Главное употребление</th></tr>
+<tr><td>N номинатив</td><td>tko? što?</td><td>grad</td><td>žena</td><td>selo</td><td>подлежащее</td></tr>
+<tr><td>G генитив</td><td>koga? čega?</td><td>grad<span class="e">a</span></td><td>žen<span class="e">e</span></td><td>sel<span class="e">a</span></td><td>iz, od, do, bez, kod; 2–4; «чей»</td></tr>
+<tr><td>D датив</td><td>komu? čemu?</td><td>grad<span class="e">u</span></td><td>žen<span class="e">i</span></td><td>sel<span class="e">u</span></td><td>кому дать; k(a)</td></tr>
+<tr><td>A аккузатив</td><td>koga? što?</td><td>grad / prijatelj<span class="e">a</span></td><td>žen<span class="e">u</span></td><td>selo</td><td>прямой объект; kamo? u / na</td></tr>
+<tr><td>V вокатив</td><td>—</td><td>grad<span class="e">e</span>!</td><td>žen<span class="e">o</span>!</td><td>selo!</td><td>обращение</td></tr>
+<tr><td>L локатив</td><td>o komu? o čemu?</td><td>grad<span class="e">u</span></td><td>žen<span class="e">i</span></td><td>sel<span class="e">u</span></td><td>gdje? u / na; o, po</td></tr>
+<tr><td>I инструментал</td><td>s kim? čime?</td><td>grad<span class="e">om</span></td><td>žen<span class="e">om</span></td><td>sel<span class="e">om</span></td><td>s / sa; чем (karticom)</td></tr>
+</table></div>
+<h3>Прилагательные в единственном числе</h3>
+<div class="scroll"><table>
+<tr><th>Падеж</th><th>м. р.</th><th>ср. р.</th><th>ж. р.</th></tr>
+<tr><td>N</td><td>dobar / dobri</td><td>dobro</td><td>dobra</td></tr>
+<tr><td>G</td><td>dobr<span class="e">og</span> · naš<span class="e">eg</span></td><td>dobr<span class="e">og</span></td><td>dobr<span class="e">e</span></td></tr>
+<tr><td>A</td><td>неживое = N · живое = G</td><td>dobro</td><td>dobr<span class="e">u</span></td></tr>
+<tr><td>L</td><td>dobr<span class="e">om</span> · naš<span class="e">em</span></td><td>dobr<span class="e">om</span></td><td>dobr<span class="e">oj</span></td></tr>
+<tr><td>I</td><td>dobr<span class="e">im</span></td><td>dobr<span class="e">im</span></td><td>dobr<span class="e">om</span></td></tr>
+</table></div>
+<div class="note"><p><b>-og / -eg, -om / -em:</b> после мягких согласных (c, č, ć, dž, đ, j, lj, nj, š, ž) пишется <b>e</b>: <b>našeg, vašem, svježeg, godišnjem</b>. Иначе — <b>o</b>: <b>dobrog, velikom</b>.</p></div>
+</article>
+
+<!-- GENITIV -->
+<article class="topic" id="genitiv">
+<h2>Генитив — koga? čega?</h2>
+<p class="lead">Самый частый падеж после именительного: «откуда», «чей», «сколько», «без чего».</p>
+<h3>Четыре случая употребления</h3>
+<table>
+<tr><td><b>1. Принадлежность, часть</b></td><td>vlasnik našeg stana — хозяин нашей квартиры; čaša bijelog vina — бокал белого вина</td></tr>
+<tr><td><b>2. После предлогов</b></td><td><b>iz, od, do, bez, kod, blizu, pored, između, ispred, prije, nakon, poslije</b></td></tr>
+<tr><td><b>3. После 2, 3, 4</b></td><td>генитив ед. ч.: dva grada, tri mjeseca</td></tr>
+<tr><td><b>4. После глаголов</b></td><td><b>bojati se, sjećati se, sjetiti se, riješiti se</b> — Sjećaš li se tog dana?</td></tr></table>
+<h3>Odakle? — Откуда?</h3>
+<table><tr><th>Род</th><th>Окончание</th><th>Примеры</th></tr>
+<tr><td>м. р.</td><td>-a</td><td>iz Kijev<span class="e">a</span>, iz London<span class="e">a</span>, iz Split<span class="e">a</span></td></tr>
+<tr><td>ср. р.</td><td>-a</td><td>iz Sarajev<span class="e">a</span>, iz Chicag<span class="e">a</span></td></tr>
+<tr><td>ж. р.</td><td>-e</td><td>iz Hrvatsk<span class="e">e</span>, iz Ukrajin<span class="e">e</span>, iz Francusk<span class="e">e</span></td></tr></table>
+<div class="ex"><p><b>Mislim, oni su iz Italije, ali nisam siguran.</b><span>Думаю, они из Италии, но я не уверен.</span></p><p><b>Mislim, iz Italije su, ali nisam siguran.</b><span>(то же, клитика su на втором месте)</span></p></div>
+<h3>Окончания с прилагательным</h3>
+<table><tr><th>Род</th><th>Прил. + сущ.</th><th>Примеры</th></tr>
+<tr><td>м. р.</td><td>-og / -eg + -a</td><td>iz glavn<span class="e">og</span> grad<span class="e">a</span> · nakon loš<span class="e">eg</span> trening<span class="e">a</span></td></tr>
+<tr><td>ср. р.</td><td>-og / -eg + -a</td><td>blizu Jadransk<span class="e">og</span> mor<span class="e">a</span> · nakon naš<span class="e">eg</span> putovanj<span class="e">a</span></td></tr>
+<tr><td>ж. р.</td><td>-e + -e</td><td>čaša mineraln<span class="e">e</span> vod<span class="e">e</span> · ulica Nikole Tesl<span class="e">e</span> · iz Sjevern<span class="e">e</span> Amerik<span class="e">e</span> · glavni grad Velik<span class="e">e</span> Britanij<span class="e">e</span></td></tr></table>
+<div class="warn"><p>Женский род <b>на согласный</b> (riječ, obitelj, ljubav, noć, stvar, večer) получает в генитиве <b>-i</b>, а прилагательное — обычное <b>-e</b>:</p><p><b>svake večeri · kod jedne obitelji · bez ove stvari</b></p></div>
+<div class="warn"><p><b>posao → na poslu, puno posla</b> (беглое a). <b>dio → u starom dijelu, iz starog dijela</b> (dio → dijel-). Отсюда <b>djelomično</b> — «частично».</p></div>
+<div class="add"><p><b>Kod</b> + генитив значит «у кого-то / где-то»: <b>kod kuće</b> (дома), <b>kod prijateljice</b>, <b>kod liječnika</b>. Направление «к кому» — другой падеж, см. <a href="#prijedlozi">Предлоги</a>.</p></div>
+</article>
+
+<!-- LOKATIV -->
+<article class="topic" id="lokativ">
+<h2>Локатив — gdje? o komu? o čemu?</h2>
+<p class="lead">Отвечает на вопрос «где?» и «о ком/о чём?». Предлоги: <b>u, na, o, po</b>.</p>
+<table><tr><th>Род</th><th>Сущ.</th><th>Прил.</th><th>Примеры</th></tr>
+<tr><td>м. р.</td><td>-u</td><td>-om / -em</td><td>u Splitu, na koncertu, na poslu, u centru · u velik<span class="e">om</span> grad<span class="e">u</span> · na godišnj<span class="e">em</span> odmor<span class="e">u</span></td></tr>
+<tr><td>ср. р.</td><td>-u</td><td>-om / -em</td><td>na moru, u jezeru · u velik<span class="e">om</span> sel<span class="e">u</span> · u naš<span class="e">em</span> dvorišt<span class="e">u</span></td></tr>
+<tr><td>ж. р.</td><td>-i</td><td>-oj</td><td>u Puli, na kavi · u turističk<span class="e">oj</span> agencij<span class="e">i</span> · u velik<span class="e">oj</span> trgovin<span class="e">i</span></td></tr></table>
+<h3>Сибиляризация в женском роде</h3>
+<p>Перед <b>-i</b> снова работает замена k → c, g → z:</p>
+<div class="ex"><p><b>banka → u banci</b><span>в банке</span></p><p><b>knjiga → u knjizi</b><span>в книге</span></p><p><b>Amerika → u Americi</b><span>в Америке</span></p></div>
+<div class="warn"><p>Без замены: имена и слова родства — <b>o baki, o Luki</b>; слова на <b>-tka, -čka, -cka</b> — <b>u tvrtki</b>; короткие и заимствованные — <b>na jogi, u ligi, o drogi</b>.</p></div>
+<h3>Страны-прилагательные</h3>
+<p>Названия на <b>-ska, -čka, -ška</b> склоняются как прилагательные (подразумевается «земля»):</p>
+<table><tr><th>Страна</th><th>Откуда (G)</th><th>Где (L)</th></tr>
+<tr><td>Hrvatska</td><td>iz Hrvatsk<span class="e">e</span></td><td>u Hrvatsk<span class="e">oj</span></td></tr>
+<tr><td>Češka</td><td>iz Češk<span class="e">e</span></td><td>u Češk<span class="e">oj</span></td></tr>
+<tr><td>Njemačka</td><td>iz Njemačk<span class="e">e</span></td><td>u Njemačk<span class="e">oj</span></td></tr>
+<tr><td>Ukrajina <small>(обычное сущ.)</small></td><td>iz Ukrajin<span class="e">e</span></td><td>u Ukrajin<span class="e">i</span></td></tr></table>
+<h3>Глаголы и фразы с локативом</h3>
+<table>
+<tr><td><b>hvala na</b> + L</td><td>м./ср. р.: na poklonu, na pitanju, na vinu, na komplimentu, na razgovoru, na razumijevanju, na svemu · ж. р.: na kavi, na informaciji, na pomoći, na večeri · hvala na zanimljivoj informaciji, na vašoj pomoći</td></tr>
+<tr><td><b>uživati u</b> + L</td><td>u životu, u danu, u vikendu, u poslu, u igri, u glazbi, u prirodi, u tišini</td></tr>
+<tr><td><b>oprostite na</b> + L</td><td>oprostite na smetnji — извините за беспокойство</td></tr>
+<tr><td><b>ovisiti o</b> + L</td><td>Sve ovisi o situaciji / o danu / o poslu / o raspoloženju. · Moj muž ovisi o šećeru.</td></tr></table>
+<div class="add"><p><b>u или na?</b> <b>u</b> — внутри чего-то закрытого, а также города и страны: u kući, u Splitu, u banci. <b>na</b> — открытые места, поверхности, острова, события и учреждения: na moru, na otoku, na koncertu, na poslu, na fakultetu, na aerodromu. Пару надо запоминать: где <b>na</b> в локативе, там <b>na</b> и в аккузативе (na posao → na poslu).</p></div>
+</article>
+
+<!-- AKUZATIV -->
+<article class="topic" id="akuzativ">
+<h2>Аккузатив — koga? što? kamo?</h2>
+<p class="lead">Прямое дополнение после большинства глаголов: imati, nemati, pitati, čekati, kuhati, vidjeti, posjetiti…</p>
+<table><tr><th>Род</th><th>Ед. ч.</th><th>Мн. ч.</th></tr>
+<tr><td>м. р. неживое</td><td>= именительный<br><b>čekam vaš odgovor · slavim dvadeseti rođendan · imam novi mobitel</b></td><td rowspan="2">-e + -e<br><b>čekam vaše odgovore · prodajem stare mobitele · imam najbolje prijatelje</b></td></tr>
+<tr><td>м. р. живое</td><td>= генитив (-og/-eg + -a)<br><b>čekam svog najboljeg prijatelja</b></td></tr>
+<tr><td>ж. р.</td><td>-u + -u<br><b>čitam zanimljivu knjigu</b></td><td>-e + -e<br><b>čitam zanimljive knjige</b></td></tr>
+<tr><td>ж. р. на согласный</td><td>-u + без изменения<br><b>laku noć · svaku večer · znam ovu riječ</b></td><td>-e + -i<br><b>znam ove riječi · pričaš neke gluposti</b></td></tr>
+<tr><td>ср. р.</td><td>= именительный<br><b>pijem bijelo vino</b></td><td>= именительный<br><b>imate li neka pitanja?</b></td></tr></table>
+<div class="ex"><p><b>Gdje su moji dokumenti? — Donesite moje dokumente! (= Donesite ih!)</b><span>Где мои документы? — Принесите мои документы! (Принесите их!)</span></p><p><b>Ja ne jedem orahe, iako znam da su orasi baš korisni.</b><span>Я не ем орехи, хотя знаю, что они очень полезны.</span></p></div>
+<h3>Kamo? — Куда? (u / na + A) против Gdje? — Где? (u / na + L)</h3>
+<table><tr><th>Kamo? (A)</th><th>Gdje? (L)</th></tr>
+<tr><td>Idem <b>u kuhinju</b>.</td><td>Ja sam <b>u kuhinji</b>.</td></tr>
+<tr><td>Idemo <b>u šetnju</b>.</td><td>Mi smo <b>u šetnji</b>.</td></tr>
+<tr><td>Idem <b>na fakultet</b>.</td><td>Ja sam <b>na fakultetu</b>.</td></tr>
+<tr><td>Idemo <b>na putovanje</b>.</td><td>Mi smo <b>na putovanju</b>.</td></tr>
+<tr><td>Idemo <b>u zračnu luku / na aerodrom</b>.</td><td>Mi smo <b>u zračnoj luci / na aerodromu</b>.</td></tr></table>
+<p>Глаголы движения: <b>ići (idem), dolaziti (dolazim), putovati (putujem)</b>; также <b>na WC</b>.</p>
+<h3>Po + A — сходить за чем-то</h3>
+<div class="ex"><p><b>Idem u poštu po paket.</b><span>Иду на почту за посылкой.</span></p><p><b>Idem u ljekarnu po lijekove.</b><span>Иду в аптеку за лекарствами.</span></p><p><b>Idem u zračnu luku po svoju prijateljicu.</b><span>Еду в аэропорт за подругой (встретить).</span></p></div>
+<h3>Za + A</h3>
+<div class="ex"><p><b>Imam poklon za muža.</b><span>У меня подарок для мужа.</span></p><p><b>Držim te za ruku.</b><span>Держу тебя за руку.</span></p><p><b>Što jedete za doručak?</b><span>Что вы едите на завтрак?</span></p><p><b>Vidimo se za tjedan dana.</b><span>Увидимся через неделю.</span></p></div>
+</article>
+
+<!-- INSTRUMENTAL -->
+<article class="topic" id="instrumental">
+<h2>Инструментал: s / sa — «с кем, с чем»</h2>
+<table><tr><th>Род</th><th>Окончание</th><th>Примеры</th></tr>
+<tr><td>м. р.</td><td>-om / -em (после мягких)</td><td>s Artem<span class="e">om</span>, s limun<span class="e">om</span> · s muž<span class="e">em</span>, s prijatelj<span class="e">em</span></td></tr>
+<tr><td>ж. р.</td><td>-om</td><td>s prijateljic<span class="e">om</span>, sa žen<span class="e">om</span></td></tr>
+<tr><td>с прил.</td><td>-im (м./ср.) · -om (ж.)</td><td>s dobr<span class="e">im</span> prijateljem · s dobr<span class="e">om</span> prijateljicom</td></tr></table>
+<div class="note"><p><b>sa</b> вместо <b>s</b> — перед словами на <b>s, š, z, ž</b> и перед сочетаниями согласных вроде <b>ps, ks, mn</b>, где иначе трудно произнести:</p><p><b>sa Sašom, sa šećerom, sa Zlatkom, sa ženom, sa psom, sa Ksenijom, sa mnom</b></p></div>
+<div class="add"><p>Инструментал без предлога — «чем, каким способом»: <b>Plaćam karticom / gotovinom</b>, <b>Idem autobusom</b>. И «когда»: <b>početkom tjedna</b> — в начале недели, <b>krajem godine</b> — в конце года.</p></div>
+</article>
+
+<!-- PRIJEDLOZI -->
+<article class="topic" id="prijedlozi">
+<h2>Предлоги: kod, k, preko, kroz, za, prije</h2>
+<table><tr><th>Предлог</th><th>Значение</th><th>Примеры</th></tr>
+<tr><td><b>kod</b> + G</td><td>у кого-то, где</td><td>kod kuće, kod prijateljice, kod liječnika</td></tr>
+<tr><td><b>k(a)</b> + D</td><td>к кому-то, куда</td><td>idem (k) kući, k prijateljici, k liječniku</td></tr>
+<tr><td><b>preko</b> + G</td><td>через (по поверхности, транзитом)</td><td>preko mosta · idem u Hrvatsku preko Mađarske</td></tr>
+<tr><td><b>kroz</b> + A</td><td>сквозь, через (внутри)</td><td>gledam kroz prozor · kroz ružičaste naočale</td></tr>
+<tr><td><b>za</b> + A</td><td>через (о времени в будущем)</td><td>za 10 minuta, za nekoliko dana</td></tr>
+<tr><td><b>prije</b> + G</td><td>назад (о прошлом); до</td><td>prije dva dana, prije tjedan dana, prije nekoliko godina, prije 10 minuta</td></tr></table>
+<div class="note"><p><b>za</b> смотрит в будущее, <b>prije</b> — в прошлое: <b>za dva dana</b> — через два дня, <b>prije dva dana</b> — два дня назад.</p></div>
+</article>
+
+<!-- PRIDJEVI -->
+<article class="topic" id="pridjevi">
+<h2>Прилагательные: согласование и формы</h2>
+<table><tr><th>Род</th><th>Ед. ч.</th><th>Мн. ч.</th></tr>
+<tr><td>м. р.</td><td>moj dobri prijatelj</td><td>moj<span class="e">i</span> dobr<span class="e">i</span> prijatelj<span class="e">i</span></td></tr>
+<tr><td>ж. р.</td><td>moja dobra prijateljica</td><td>moj<span class="e">e</span> dobr<span class="e">e</span> prijateljic<span class="e">e</span></td></tr>
+<tr><td>ср. р.</td><td>moje ukusno piće</td><td>moj<span class="e">a</span> ukusn<span class="e">a</span> pić<span class="e">a</span></td></tr></table>
+<h3>Беглое «a» в мужском роде</h3>
+<div class="ex"><p><b>bolestan — bolesna</b><span>больной</span></p><p><b>izvrstan — izvrsna</b><span>отличный</span></p><p><b>koristan — korisna</b><span>полезный</span></p><p><b>težak — teška, teško</b><span>тяжёлый, трудный</span></p><p><b>nizak — niska, nisko</b><span>низкий</span></p><p><b>sladak — slatka, slatko</b><span>сладкий</span></p><p><b>povoljan — povoljna</b><span>выгодный</span></p></div>
+<div class="add"><p>Похожая история с <b>-o</b> на месте <b>-l</b>: <b>veseo — vesela</b>, <b>debeo — debela</b>, <b>topao — topla</b>.</p></div>
+<h3>Brz или brzi?</h3>
+<p>Перед существительным, особенно когда перечисляем признаки, ставится полная форма на <b>-i</b>; в роли сказуемого после biti — краткая.</p>
+<div class="ex"><p><b>Imam brzi auto.</b><span>У меня быстрая машина. (не «brz auto»)</span></p><p><b>Auto je brz.</b><span>Машина быстрая.</span></p></div>
+<h3>Kakav? или Koji?</h3>
+<table><tr><td><b>KAKAV</b> — какой по качеству</td><td>Kakav je stan? — Stan je dvosoban i jako komforan. · Kakav je vaš auto? — Brz, crn i nov.</td></tr>
+<tr><td><b>KOJI</b> — какой из (выбор)</td><td>Koji film ti se sviđa? — Dirty Dancing. · Koji auto voziš? — BMW.</td></tr></table>
+<h3>Пары-антонимы</h3>
+<div class="scroll"><table><tr><th>Хорватский</th><th>Перевод</th></tr>
+<tr><td>mršav ↔ debeo</td><td>худой ↔ толстый</td></tr>
+<tr><td>marljiv ↔ lijen</td><td>трудолюбивый ↔ ленивый</td></tr>
+<tr><td>strog ↔ blag</td><td>строгий ↔ мягкий</td></tr>
+<tr><td>tužan ↔ veseo</td><td>грустный ↔ весёлый</td></tr>
+<tr><td>jednostavan ↔ kompliciran</td><td>простой ↔ сложный</td></tr>
+<tr><td>bolestan ↔ zdrav</td><td>больной ↔ здоровый</td></tr>
+<tr><td>spor ↔ brz</td><td>медленный ↔ быстрый</td></tr>
+<tr><td>umjetan ↔ pravi</td><td>искусственный ↔ настоящий</td></tr>
+<tr><td>znatiželjan = radoznao</td><td>любопытный (синонимы)</td></tr>
+<tr><td>posljednji = zadnji</td><td>последний (синонимы)</td></tr></table></div>
+<div class="ex"><p><b>Imam dobro raspoloženje = Dobro sam raspoložen(a).</b><span>У меня хорошее настроение.</span></p><p><b>Nije spor, nego brz.</b><span>Он не медленный, а быстрый.</span></p><p><b>umjetna inteligencija</b><span>искусственный интеллект</span></p></div>
+</article>
+
+<!-- KOMPARATIV -->
+<article class="topic" id="komparativ">
+<h2>Сравнительная и превосходная степень</h2>
+<table><tr><th>Способ</th><th>Примеры</th></tr>
+<tr><td><b>-iji</b> (основной)</td><td>jeftin → jeftin<span class="e">iji</span>, star → star<span class="e">iji</span>, nov → nov<span class="e">iji</span></td></tr>
+<tr><td><b>-ji</b> со сменой согласной</td><td>skup → sku<span class="e">plji</span>, mlad → mla<span class="e">đi</span>, čvrst → čvr<span class="e">šći</span>, brz → br<span class="e">ži</span>, jak → ja<span class="e">či</span>, tih → ti<span class="e">ši</span></td></tr>
+<tr><td>Неправильные</td><td>dobar → <b>bolji</b>, loš → <b>gori</b>, velik → <b>veći</b>, malen → <b>manji</b>, dug → <b>duži</b></td></tr>
+<tr><td>Превосходная</td><td><b>naj</b> + сравнительная: star → stariji → <b>najstariji</b>, dobar → <b>najbolji</b></td></tr></table>
+<div class="note"><p>«Чем» — <b>od + генитив</b> или <b>nego + именительный</b>: <b>Stariji je od mene.</b> = <b>Stariji je nego ja.</b></p></div>
+<div class="ex"><p><b>Jaroslav je stariji od mene 3 godine.</b><span>Ярослав старше меня на 3 года.</span></p><p><b>Ja sam mlađa od Jaroslava 3 godine.</b><span>Я младше Ярослава на 3 года.</span></p><p><b>Artem je mlađi od Saše pola godine.</b><span>Артём младше Саши на полгода.</span></p><p><b>mlađi brat od Petra</b><span>младший брат Петра</span></p></div>
+<div class="add"><p>В нейтральной речи разницу чаще ставят вперёд: <b>Jaroslav je tri godine stariji od mene.</b></p></div>
+</article>
+
+<!-- ZAMJENICE -->
+<article class="topic" id="zamjenice">
+<h2>Указательные и притяжательные местоимения</h2>
+<h3>Ovaj, taj, onaj — этот, тот, вон тот</h3>
+<table><tr><th></th><th>м. р.</th><th>ж. р.</th><th>ср. р.</th></tr>
+<tr><td><b>ovaj</b> — рядом со мной</td><td>ovaj grad → ovi gradovi</td><td>ova torba → ove torbe</td><td>ovo jezero → ova jezera</td></tr>
+<tr><td><b>taj</b> — рядом с тобой / о чём говорили</td><td>taj grad → ti gradovi</td><td>ta → te</td><td>to → ta</td></tr>
+<tr><td><b>onaj</b> — далеко от обоих</td><td>onaj muškarac → oni muškarci</td><td>ona → one</td><td>ono → ona</td></tr></table>
+<h3>Его, её, их</h3>
+<table><tr><th></th><th>м. р.</th><th>ж. р.</th><th>ср. р.</th><th>мн. ч. м. р.</th></tr>
+<tr><td>его</td><td>njegov auto</td><td>njegova žena</td><td>njegovo pivo</td><td>njegovi prijatelji</td></tr>
+<tr><td>её</td><td>njezin muž</td><td>njezina slika</td><td>njezino dijete</td><td>njezini problemi</td></tr>
+<tr><td>их</td><td>njihov stan</td><td>njihova kuća</td><td>njihovo selo</td><td>njihovi prijatelji</td></tr></table>
+<div class="add"><p>Полный набор: <b>moj, tvoj, njegov, njezin (разг. njen), naš, vaš, njihov</b> — все изменяются как прилагательные.</p><p><b>svoj</b> — «свой», указывает на подлежащее: <b>Čekam svog najboljeg prijatelja.</b> <b>Idem po svoju prijateljicu.</b></p></div>
+<div class="note"><p><b>sa mnom</b> — «со мной» (инструментал от ja).</p></div>
+</article>
+
+<!-- PRISVOJNI -->
+<article class="topic" id="prisvojni">
+<h2>Притяжательные и относительные прилагательные</h2>
+<h3>Чей? — от людей (живое)</h3>
+<table><tr><th>Основа</th><th>Суффикс</th><th>Примеры</th></tr>
+<tr><td>м. р., твёрдая</td><td><b>-ov</b></td><td>Vedran → Vedranov, Marko → Markov, susjed → susjedov</td></tr>
+<tr><td>м. р., мягкая (c, č, ć, j, lj, nj, ž…)</td><td><b>-ev</b></td><td>prijatelj → prijateljev, muž → mužev, Modrić → Modrićev, Gaj → Gajeva ulica</td></tr>
+<tr><td>ж. р. и слова на -a</td><td><b>-in</b></td><td>sestra → sestrin, mama → mamin, Saša → Sašin, Tesla → Teslin, tata → tatin</td></tr></table>
+<p>Форма меняется по роду предмета: <b>Markov auto · Markova žena · Markovo dijete</b>.</p>
+<div class="warn"><p><b>otac → očev, stric → stričev</b>; <b>Petar Studenac → Studenčeva ulica</b> (беглое a + c → č).</p><p><b>šefica → šefičin, Ljubica → Ljubičin</b> (c → č перед -in).</p><p><b>dijete → djetetov</b>.</p></div>
+<h3>Какой? — от мест и стран (неживое)</h3>
+<table><tr><th>Суффикс</th><th>Когда</th><th>Примеры</th></tr>
+<tr><td><b>-ski</b></td><td>обычно</td><td>Hrvatska → hrvatski, Split → splitski, Pula → pulski, Europa → europski</td></tr>
+<tr><td><b>-čki</b></td><td>основа на k, c, č</td><td>Njemačka → njemački, Karlovac → karlovački, Grčka → grčki, Amerika → američki, Rijeka → riječki</td></tr>
+<tr><td><b>-ški</b></td><td>основа на š, h, s, z</td><td>Češka → češki, Pariz → pariški, Norveška → norveški</td></tr></table>
+<div class="add"><p>Прилагательные пишутся с маленькой буквы (<b>hrvatski</b>), а люди — с большой (<b>Hrvat, Hrvatica, Grk, Čeh</b>).</p></div>
+</article>
+
+<!-- BROJEVI -->
+<article class="topic" id="brojevi">
+<h2>Счёт: 1, 2–4, 5 и больше</h2>
+<p class="lead">Форма существительного зависит от числа — как в русском «один час, два часа, пять часов».</p>
+<div class="scroll"><table><tr><th>1</th><th>2, 3, 4</th><th>5, 6, 7…, nekoliko, koliko</th></tr>
+<tr><td>dan</td><td>dana</td><td>dana</td></tr>
+<tr><td>mjesec</td><td>mjeseca</td><td>mjeseci</td></tr>
+<tr><td>sat</td><td>sata</td><td>sati</td></tr>
+<tr><td>tjedan</td><td>tjedna</td><td>tjedana</td></tr>
+<tr><td>godina</td><td>godine</td><td>godina</td></tr>
+<tr><td>kilometar</td><td>kilometra</td><td>kilometara (и 0)</td></tr>
+<tr><td>stranac</td><td>stranca</td><td>stranaca</td></tr></table></div>
+<div class="note"><p><b>2–4:</b> м. и ср. р. → генитив ед. ч. (dva grada); ж. р. → им. мн. ч. (dvije godine).</p><p><b>5+:</b> генитив мн. ч.; у м. р. часто появляется вставное <b>a</b>: kilometara, stranaca.</p></div>
+<div class="add"><p>Решает <b>последняя цифра</b>: 21 как 1 (dvadeset i jedan dan), 22–24 как 2–4 (dvadeset dva dana), но <b>11–14</b> — как 5 (dvanaest godina). Так же, как 5+, ведут себя <b>nekoliko, koliko, puno, malo</b>.</p></div>
+<h3>«Час времени»: единица с уточнением</h3>
+<div class="ex"><p><b>sat vremena</b><span>один час</span></p><p><b>tjedan dana</b><span>одна неделя</span></p><p><b>mjesec dana</b><span>один месяц</span></p><p><b>godina dana</b><span>один год</span></p></div>
+</article>
+
+<!-- DATUMI -->
+<article class="topic" id="datumi">
+<h2>Порядковые числительные и даты</h2>
+<div class="cols">
+<table><tr><th>№</th><th>Порядковое</th></tr>
+<tr><td>0</td><td>nulti</td></tr><tr><td>1</td><td>prvi</td></tr><tr><td>2</td><td>drugi</td></tr><tr><td>3</td><td>treći</td></tr><tr><td>4</td><td>četvrti</td></tr><tr><td>5</td><td>peti</td></tr><tr><td>6</td><td>šesti</td></tr><tr><td>7</td><td>sedmi</td></tr></table>
+<table><tr><th>№</th><th>Порядковое</th></tr>
+<tr><td>8</td><td>osmi</td></tr><tr><td>9</td><td>deveti</td></tr><tr><td>10</td><td>deseti</td></tr><tr><td>11</td><td>jedanaesti</td></tr><tr><td>20</td><td>dvadeseti</td></tr><tr><td>21</td><td>dvadeset prvi</td></tr><tr><td>100</td><td>stoti</td></tr><tr><td>1000</td><td>tisućiti</td></tr></table>
+</div>
+<h3>Месяцы</h3>
+<p>В датах название месяца стоит в генитиве: «двадцатого <b>марта</b>» → <b>dvadesetog ožujka</b>.</p>
+<div class="add"><p>В конспекте встречались veljača, ožujak, listopad, studeni; ниже полный список. Можно говорить и проще — номером месяца: <b>u 6. mjesecu</b> — в июне.</p></div>
+<div class="scroll"><table><tr><th>№</th><th>Месяц</th><th>Чего? (в дате)</th><th>Перевод</th></tr>
+<tr><td>1</td><td>siječanj</td><td>siječnja</td><td>январь</td></tr>
+<tr><td>2</td><td>veljača</td><td>veljače</td><td>февраль</td></tr>
+<tr><td>3</td><td>ožujak</td><td>ožujka</td><td>март</td></tr>
+<tr><td>4</td><td>travanj</td><td>travnja</td><td>апрель</td></tr>
+<tr><td>5</td><td>svibanj</td><td>svibnja</td><td>май</td></tr>
+<tr><td>6</td><td>lipanj</td><td>lipnja</td><td>июнь</td></tr>
+<tr><td>7</td><td>srpanj</td><td>srpnja</td><td>июль</td></tr>
+<tr><td>8</td><td>kolovoz</td><td>kolovoza</td><td>август</td></tr>
+<tr><td>9</td><td>rujan</td><td>rujna</td><td>сентябрь</td></tr>
+<tr><td>10</td><td>listopad</td><td>listopada</td><td>октябрь</td></tr>
+<tr><td>11</td><td>studeni</td><td>studenog(a)</td><td>ноябрь (склоняется как прил.)</td></tr>
+<tr><td>12</td><td>prosinac</td><td>prosinca</td><td>декабрь</td></tr></table></div>
+<h3>Как сказать дату</h3>
+<div class="note"><p>Когда? → <b>порядковое в генитиве + месяц в генитиве + год в генитиве</b>. В письме после порядкового числа ставится точка: <b>21. 11.</b></p></div>
+<div class="ex">
+<p><b>14. 10. 1997. — Artem je rođen četrnaestog listopada tisuću devetsto devedeset sedme godine.</b><span>Артём родился 14 октября 1997 года.</span></p>
+<p><b>Saša je rođena dvadesetog ožujka…</b><span>Саша родилась 20 марта…</span></p>
+<p><b>Rat je počeo dvadeset četvrtog veljače dvije tisuće dvadeset druge.</b><span>Война началась 24 февраля 2022 года.</span></p>
+<p><b>Čujemo se dvadeset prvog studenog.</b><span>Созвонимся 21 ноября.</span></p>
+<p><b>Rođena sam 23. veljače.</b><span>Я родилась 23 февраля.</span></p>
+<p><b>Ja dolazim u 6. mjesecu.</b><span>Я приезжаю в июне.</span></p>
+</div>
+<div class="warn"><p>В годе склоняются <b>тысяча</b> и последнее слово: tisuć<b>u</b> devetsto devedeset sedm<b>e</b> · dvije tisuće dvadeset drug<b>e</b>. Месяц <b>studeni</b> — прилагательное, поэтому <b>studenog</b>, а не «studenja».</p></div>
+</article>
+
+<!-- VRIJEME -->
+<article class="topic" id="vrijeme">
+<h2>Часы, частота, времена года</h2>
+<h3>Koliko je sati?</h3>
+<table><tr><th>Время</th><th>Как сказать</th></tr>
+<tr><td>8:00</td><td>osam (sati)</td></tr>
+<tr><td>8:15</td><td>osam i petnaest · osam i četvrt</td></tr>
+<tr><td>13:30</td><td><b>pola dva</b> · jedan i pol · trinaest i trideset</td></tr>
+<tr><td>7:45</td><td><b>petnaest do osam</b> · četvrt do osam</td></tr></table>
+<div class="warn"><p><b>pola dva</b> — это 1:30 (половина второго), а не 2:30. Как в русском.</p></div>
+<h3>Как часто?</h3>
+<div class="ex">
+<p><b>Ja pijem kavu dva puta dnevno.</b><span>Пью кофе два раза в день.</span></p>
+<p><b>Ja igram tenis dva puta tjedno.</b><span>Играю в теннис два раза в неделю.</span></p>
+<p><b>Ja idem na šišanje jedan put mjesečno.</b><span>Хожу стричься раз в месяц.</span></p>
+<p><b>Mi idemo na putovanje nekoliko puta godišnje.</b><span>Мы путешествуем несколько раз в год.</span></p>
+</div>
+<h3>Времена года</h3>
+<table><tr><th>Сезон</th><th>Когда?</th></tr>
+<tr><td>zima</td><td><b>zimi</b> — зимой</td></tr>
+<tr><td>ljeto</td><td><b>ljeti</b> — летом</td></tr>
+<tr><td>jesen</td><td><b>u jesen</b> — осенью</td></tr>
+<tr><td>proljeće</td><td><b>u proljeće</b> — весной</td></tr></table>
+<h3>Начало и конец</h3>
+<table><tr><td>početak</td><td><b>na početku</b> / <b>početkom</b> (+ G) — в начале: početkom mjeseca</td></tr>
+<tr><td>kraj</td><td><b>na kraju</b> / <b>krajem</b> (+ G) — в конце: krajem godine</td></tr></table>
+<h3>Праздники</h3>
+<table><tr><td><b>praznik</b></td><td>светский праздник: Valentinov dan, Međunarodni dan žena</td></tr>
+<tr><td><b>blagdan</b></td><td>религиозный праздник: Božić, Uskrs, Sveti Nikola</td></tr>
+<tr><td>božićno drvce · božićni bor</td><td>новогодняя / рождественская ёлка</td></tr></table>
+</article>
+
+<!-- RECENICA -->
+<article class="topic" id="recenica">
+<h2>Сложные предложения: da, iako, ako, nego</h2>
+<h3>DA = «что»</h3>
+<p>Русскому «что» в придаточном соответствует <b>da</b> (а не «što»):</p>
+<div class="ex">
+<p><b>Mislim da su (oni) dobri ljudi.</b><span>Думаю, что они хорошие люди.</span></p>
+<p><b>Siguran sam da je ona kod kuće.</b><span>Я уверен, что она дома.</span></p>
+<p><b>Znam da je to loše.</b><span>Я знаю, что это плохо.</span></p>
+</div>
+<h3>DA = «чтобы»</h3>
+<div class="cols">
+<div><p><b>da + презент</b> — проще и чаще в речи:</p>
+<div class="ex"><p><b>Učimo hrvatski da razumijemo Hrvate.</b><span>Учим хорватский, чтобы понимать хорватов.</span></p><p><b>Idem u trgovinu da kupim hranu / namirnice.</b><span>Иду в магазин купить еды.</span></p><p><b>Želim da znaš o tome.</b><span>Хочу, чтобы ты знал об этом.</span></p></div></div>
+<div><p><b>da + кондиционал</b> — более книжно, для цели:</p>
+<div class="ex"><p><b>Učimo hrvatski da bismo razumjeli Hrvate.</b><span>(то же, книжно)</span></p><p><b>Idem u trgovinu da bih kupila hranu.</b><span>(то же, говорит женщина)</span></p></div></div>
+</div>
+<div class="add"><p>После <b>želim, hoću, molim</b> (хотеть, просить) естественнее презент: <b>Želim da znaš.</b> Вариант <b>Želim da bi ti znao</b> встречается, но звучит тяжеловесно.</p></div>
+<h3>Ako, iako, ipak</h3>
+<table><tr><td><b>ako</b></td><td>если</td><td>Ako imaš vremena, dođi. — Если есть время, приходи.</td></tr>
+<tr><td><b>iako</b></td><td>хотя</td><td>Iako pada kiša, idemo u šetnju. — Хотя идёт дождь, идём гулять.</td></tr>
+<tr><td><b>ipak</b></td><td>всё-таки</td><td>Ipak dolazim. — Я всё-таки приду.</td></tr>
+<tr><td><b>tako da</b></td><td>так что</td><td>Kasnim, tako da počnite bez mene. — Я опаздываю, так что начинайте без меня.</td></tr></table>
+<div class="warn"><p><b>ako</b> и <b>iako</b> отличаются одной буквой, но смысл противоположный: условие против уступки.</p></div>
+<h3>Ne…, nego… — «не…, а…»</h3>
+<div class="ex"><p><b>Nije spor, nego brz.</b><span>Он не медленный, а быстрый.</span></p></div>
+<div class="add"><p>После отрицания «а» переводится как <b>nego</b>, не <b>ali</b>. <b>ali</b> — «но»: <b>Mislim da su iz Italije, ali nisam siguran.</b></p></div>
+</article>
+
+<!-- EVO -->
+<article class="topic" id="evo">
+<h2>Evo — «вот»</h2>
+<p>У <b>evo</b> две конструкции: с <b>to je</b> + именительный или сразу + <b>генитив</b>.</p>
+<table><tr><th>Evo, to je + N</th><th>Evo + G</th><th>Перевод</th></tr>
+<tr><td>Evo, to je vaša kava.</td><td><b>Evo vaše kave!</b></td><td>Вот ваш кофе!</td></tr>
+<tr><td>Evo, to je moj muž.</td><td><b>Evo mojeg muža!</b></td><td>Вот мой муж!</td></tr>
+<tr><td>Evo, to je naša Milana.</td><td><b>Evo naše Milane!</b></td><td>Вот наша Милана!</td></tr></table>
+</article>
+
+<!-- NARJECJA -->
+<article class="topic" id="narjecja">
+<h2>Наречия и хорватские слова против сербских</h2>
+<h3>Ijekavica, ekavica, ikavica</h3>
+<p>Старый звук «ять» в разных регионах звучит по-разному:</p>
+<table><tr><th>Вариант</th><th>Где</th><th>Пример</th></tr>
+<tr><td><b>ijekavica</b></td><td>литературный хорватский</td><td>L<span class="e">ije</span>pa d<span class="e">je</span>vojka s<span class="e">je</span>di i pije b<span class="e">ije</span>lu kavu.</td></tr>
+<tr><td><b>ekavica</b></td><td>Сербия</td><td>L<span class="e">e</span>pa d<span class="e">e</span>vojka s<span class="e">e</span>di i pije b<span class="e">e</span>lu kafu.</td></tr>
+<tr><td><b>ikavica</b></td><td>Далмация (разговорная)</td><td>L<span class="e">i</span>pa d<span class="e">i</span>vojka s<span class="e">i</span>di i pije b<span class="e">i</span>lu kavu.</td></tr></table>
+<h3>Хорватский литературный против разговорного / сербского</h3>
+<table><tr><th>Литературный хорватский</th><th>Разговорное / сербское</th><th>Перевод</th></tr>
+<tr><td>zračna luka</td><td>aerodrom</td><td>аэропорт (в Хорватии говорят оба)</td></tr>
+<tr><td>perilica rublja</td><td>veš mašina</td><td>стиральная машина</td></tr>
+<tr><td>perilica (po)suđa</td><td>suđerica</td><td>посудомоечная машина</td></tr>
+<tr><td>Je li…? / Znaš li…?</td><td>Da li…?</td><td>вопрос</td></tr>
+<tr><td>kava</td><td>kafa</td><td>кофе</td></tr></table>
+</article>
+
+<!-- IZRAZI -->
+<article class="topic" id="izrazi">
+<h2>Разговорные выражения</h2>
+<table>
+<tr><td><b>nemam pojma</b></td><td>понятия не имею</td></tr>
+<tr><td><b>nema problema = nema frke</b> (разг.)</td><td>без проблем</td></tr>
+<tr><td><b>meni je svejedno</b></td><td>мне всё равно (нейтрально)</td></tr>
+<tr><td><b>baš me briga</b></td><td>мне плевать (грубовато)</td></tr>
+<tr><td><b>boli me k…</b></td><td>мат — понимать, но самим не использовать</td></tr>
+<tr><td><b>laku noć</b> · <b>ugodnu večer</b></td><td>спокойной ночи · приятного вечера</td></tr>
+<tr><td><b>da vas upoznam…</b></td><td>позвольте вас познакомить…</td></tr>
+<tr><td><b>kupiti na kredit / na rate</b></td><td>купить в кредит / в рассрочку</td></tr>
+<tr><td><b>hvala na svemu</b></td><td>спасибо за всё</td></tr>
+<tr><td><b>Ovisi o mojem raspoloženju.</b></td><td>Зависит от моего настроения.</td></tr>
+<tr><td><b>Sutra moram rano ustati jer imam lokalno natjecanje.</b></td><td>Завтра надо рано встать: у меня местные соревнования.</td></tr>
+<tr><td><b>Ne mogu ništa reći o tome.</b></td><td>Ничего не могу об этом сказать.</td></tr></table>
+<div class="warn"><p>«Спокойной ночи» — это прощание перед сном. Вечером при расставании говорят <b>Ugodnu večer!</b> или <b>Laku noć</b> — оба в винительном падеже (желаю что?).</p></div>
+</article>
+
+</div>
+</section>
+
+<style>
+#dict[hidden],#gram[hidden]{display:none}
+.dtop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:14px}
+#q{width:100%;font:inherit;font-size:16px;padding:12px 16px;min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+#q:focus{border-color:var(--blue);outline:0}
+.tgl{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500}
+.tgl[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#full[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px}
+.chips button{flex:none;border:0;background:var(--card);border-radius:999px;padding:6px 14px;min-height:40px;font-weight:500;font-size:15px}
+.chips button span{color:var(--mute);margin-left:6px;font-size:14px}
+.chips button.on{background:var(--blue);color:#fff}.chips button.on span{color:#d5e8f8}
+#subs button{background:transparent;border:1.5px solid var(--line)}
+#subs button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#subs button.on span{color:inherit}
+.hint{color:var(--mute);font-size:14px;margin:0 0 6px}
+.grp h3{font-size:16px;margin:18px 0 4px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.grp h3 small{font-family:Onest,sans-serif;font-weight:500;font-size:13px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));column-gap:28px}
+.w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:7px 4px;min-height:40px;font-size:15px;line-height:1.35}
+.w:hover{background:var(--card)}
+.w .hr{font-weight:700}
+.w .ru{color:var(--blue)}
+.w .d{grid-column:1/-1;display:none;font-size:14px;padding:4px 0 2px}
+.w.open .d,.full .w .d{display:block}
+.w .m{color:var(--mute)}
+.w .d i{display:block;margin-top:2px}
+.w .d span{color:var(--mute)}
+.qru .w:not(.open) .ru,.qru .w:not(.open) .d>span:last-child{filter:blur(6px);user-select:none}
+.qhr .w:not(.open) .hr,.qhr .w:not(.open) .d .m,.qhr .w:not(.open) .d i{filter:blur(6px);user-select:none}
+.nw{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--red);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+#types button[data-t=new].on{background:var(--red)}
+.empty{padding:40px 0;color:var(--mute)}
+.tbtns{display:flex;gap:8px;flex-wrap:wrap}
+#quizhr[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:520px){.tbtns .tgl{flex:1;justify-content:center;padding:0 8px}}
+@media(max-width:520px){.dtop{grid-template-columns:1fr}}
+</style>
+<section id="dict" hidden>
+  <div class="dtop">
+    <input id="q" type="search" placeholder="Поиск по-хорватски или по-русски (можно без č, ć, š, ž)" aria-label="Поиск по словарю" autocomplete="off">
+    <div class="tbtns"><button class="tgl" id="full" aria-pressed="false">Примеры</button><button class="tgl" id="quiz" aria-pressed="false">Скрыть перевод</button><button class="tgl" id="quizhr" aria-pressed="false">Скрыть слово</button></div>
+  </div>
+  <div class="chips" id="types" aria-label="Части речи"></div>
+  <div class="chips" id="subs" aria-label="Смысловые группы"></div>
+  <p class="hint" id="hint"></p>
+  <div id="list"></div>
+</section>
+</main>
+<style>
+#up{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;width:48px;height:48px;border-radius:50%;border:0;background:var(--blue);color:#fff;opacity:.85;box-shadow:0 4px 14px rgba(0,0,0,.25);display:grid;place-items:center;transition:opacity .2s,transform .2s}
+#up:hover{opacity:1}
+#up[hidden]{display:none}
+#up svg{width:22px;height:22px}
+</style>
+<button id="up" hidden aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+{
+const T={gl:'Глаголы',im:'Существительные',pr:'Прилагательные',pl:'Наречия и частицы',mz:'Местоимения',ve:'Союзы',iz:'Выражения'};
+// [тип, группа, слово, грамматика, перевод, пример, перевод примера]
+const W=[
+['gl','Спорт','vježbati','несов. · ja vježbam','тренироваться, заниматься спортом; упражняться','Vježbam tri puta tjedno.','Я тренируюсь три раза в неделю.'],
+['gl','Спорт','raditi sklekove','несов. · ja radim sklekove','отжиматься','Svako jutro radim dvadeset sklekova.','Каждое утро делаю двадцать отжиманий.'],
+['gl','Спорт','raditi čučnjeve','несов. · ja radim čučnjeve','приседать','Danas radimo čučnjeve s utegom.','Сегодня приседаем с весом.'],
+['gl','Спорт','raditi iskorake / zakorake','несов. · ja radim iskorake','делать выпады вперёд / назад','Napravi deset iskoraka svakom nogom.','Сделай десять выпадов каждой ногой.'],
+['gl','Спорт','raditi trbušnjake','несов. · ja radim trbušnjake','качать пресс','Nakon treninga radim trbušnjake.','После тренировки качаю пресс.'],
+['gl','Спорт','skijati','несов. · ja skijam','кататься на лыжах','Iva, Anita i Leon skijaju.','Ива, Анита и Леон катаются на лыжах.'],
+['gl','Движение','doći','сов. · ja dođem · перф. došao · несов. dolaziti (dolazim)','прийти, приехать','Možeš li doći malo ranije?','Можешь прийти чуть раньше?'],
+['gl','Движение','silaziti','несов. · ja silazim · сов. sići (siđem)','спускаться; выходить (из транспорта)','Silazim na sljedećoj stanici.','Я выхожу на следующей остановке.'],
+['gl','Движение','ući','сов. · ja uđem · несов. ulaziti (ulazim)','войти, зайти','Uđite slobodno!','Заходите, не стесняйтесь!'],
+['gl','Движение','vraćati se','несов. · ja se vraćam · сов. vratiti se (vratim se)','возвращаться','Vraćam se kući jako kasno.','Возвращаюсь домой очень поздно.'],
+['gl','Движение','požuriti (se)','сов. · ja (se) požurim · несов. žuriti (se) (žurim)','поторопиться, поспешить','Požurite, vlak polazi za pet minuta!','Поторопитесь, поезд отходит через пять минут!'],
+['gl','Движение','hodati','несов. · ja hodam','ходить (пешком), гулять','Sportaši hodaju po parku.','Спортсмены ходят по парку.'],
+['gl','Движение','voziti','несов. · ja vozim','водить (машину); везти','Voziš li auto?','Ты водишь машину?'],
+['gl','Движение','stići','сов. · ja stignem · перф. stigao, stigli · несов. stizati (stižem)','прибыть, добраться; успеть','Stigli smo u Split navečer.','Мы добрались до Сплита вечером.',1],
+['gl','Движение','prolaziti','несов. · ja prolazim · 3 л. prolazi · сов. proći (prođem)','проходить; проезжать (мимо, через)','Vrijeme brzo prolazi.','Время быстро проходит.',1],
+['gl','Движение','provući (se)','сов. · ja provučem · перф. provukao · несов. provlačiti','протащить, просунуть; (se) протиснуться, пролезть','Provukao se kroz gužvu.','Он протиснулся сквозь толпу.',1],
+['gl','Речь и общение','ponavljati','несов. · ja ponavljam · сов. ponoviti (ponovim)','повторять / повторить','Možete li ponoviti, molim?','Можете повторить, пожалуйста?'],
+['gl','Речь и общение','ispričavati se','несов. · ja se ispričavam · сов. ispričati se','извиняться','Ispričavam se zbog kašnjenja.','Извините за опоздание.'],
+['gl','Речь и общение','izgovarati','несов. · ja izgovaram · сов. izgovoriti','произносить, выговаривать','Kako se izgovara ova riječ?','Как произносится это слово?'],
+['gl','Речь и общение','ogovarati','несов. · ja ogovaram','сплетничать, обсуждать за спиной','Ne volim ogovarati kolege.','Не люблю сплетничать о коллегах.'],
+['gl','Речь и общение','raspraviti','сов. · ja raspravim · несов. raspravljati (raspravljam)','обсудить','Moramo raspraviti taj problem.','Нам нужно обсудить эту проблему.'],
+['gl','Речь и общение','reći','сов. · ja rečem · перф. rekao · имп. reci','сказать','Reci mi istinu!','Скажи мне правду!'],
+['gl','Речь и общение','razgovarati','несов. · ja razgovaram','разговаривать','Prijatelji razgovaraju u kafiću.','Друзья разговаривают в кафе.'],
+['gl','Речь и общение','javljati se','несов. · ja se javljam · сов. javiti se','отвечать (на звонок, сообщение); давать о себе знать','Zašto se ne javljaš na telefon?','Почему ты не берёшь трубку?'],
+['gl','Речь и общение','čuditi se','несов. · ja se čudim · сов. začuditi se','удивляться','Čudim se kako dobro govoriš hrvatski.','Удивляюсь, как хорошо ты говоришь по-хорватски.'],
+['gl','Речь и общение','družiti se','несов. · ja se družim','общаться, проводить время вместе','Vikendom se družim s prijateljima.','По выходным встречаюсь с друзьями.'],
+['gl','Речь и общение','ljubiti','несов. · ja ljubim · сов. poljubiti','целовать; (книжн.) любить','Ljubi te mama!','Мама тебя целует!'],
+['gl','Быт и покупки','kupovati','несов. · ja kupujem · сов. kupiti (kupim)','покупать','Kruh uvijek kupujem u ovom dućanu.','Хлеб всегда покупаю в этом магазине.'],
+['gl','Быт и покупки','plaćati','несов. · ja plaćam · сов. platiti (platim)','платить','Plaćam karticom.','Плачу картой.'],
+['gl','Быт и покупки','koštati','несов. · 3 л. košta','стоить (о цене)','Koliko košta ova haljina?','Сколько стоит это платье?'],
+['gl','Быт и покупки','trošiti','несов. · ja trošim · сов. potrošiti','тратить','Previše trošim na kavu.','Я слишком много трачу на кофе.'],
+['gl','Быт и покупки','zarađivati','несов. · ja zarađujem · сов. zaraditi','зарабатывать','Koliko zarađuje informatičar?','Сколько зарабатывает программист?'],
+['gl','Быт и покупки','rezervirati','двувидовой · ja rezerviram','бронировать, резервировать','Rezervirao sam stol za večeras.','Я забронировал столик на вечер.'],
+['gl','Быт и покупки','donijeti','сов. · ja donesem · несов. donositi (donosim)','принести','Donesite moje dokumente!','Принесите мои документы!'],
+['gl','Быт и покупки','pripremati','несов. · ja pripremam · сов. pripremiti','готовить (еду); подготавливать','Pripremam ručak za cijelu obitelj.','Готовлю обед на всю семью.'],
+['gl','Быт и покупки','kuhati','несов. · ja kuham · сов. skuhati','готовить (еду), варить','Mama i tata kuhaju ručak.','Мама с папой готовят обед.'],
+['gl','Быт и покупки','posjećivati','несов. · ja posjećujem · сов. posjetiti (posjetim)','посещать, навещать','Ljeti često posjećujemo prijatelje u Splitu.','Летом мы часто навещаем друзей в Сплите.'],
+['gl','Быт и покупки','slati','несов. · ja šaljem · сов. poslati (pošaljem)','посылать, отправлять','Pošalji mi poruku kad stigneš.','Напиши мне, когда доберёшься.'],
+['gl','Быт и покупки','čekati','несов. · ja čekam','ждать','Marko i Ivan čekaju autobus.','Марко и Иван ждут автобус.'],
+['gl','Быт и покупки','tražiti','несов. · ja tražim','искать; просить','Tražim ključeve.','Я ищу ключи.'],
+['gl','Быт и покупки','napraviti','сов. · ja napravim · несов. praviti','сделать','Napravio sam pogrešku.','Я сделал ошибку.'],
+['gl','Быт и покупки','spavati','несов. · ja spavam','спать','Brat i sestra spavaju.','Брат и сестра спят.'],
+['gl','Быт и покупки','buditi se','несов. · ja se budim · сов. probuditi se','просыпаться','Budim se u sedam.','Я просыпаюсь в семь.'],
+['gl','Быт и покупки','tuširati se','несов. · ja se tuširam','принимать душ','Tuširam se nakon treninga.','Принимаю душ после тренировки.'],
+['gl','Быт и покупки','sjediti','несов. · ja sjedim','сидеть','Sjedimo na terasi.','Мы сидим на террасе.'],
+['gl','Быт и покупки','pušiti','несов. · ja pušim','курить','Ne pušim već dvije godine.','Я не курю уже два года.'],
+['gl','Работа и учёба','raditi','несов. · ja radim','работать; делать','Radim od kuće.','Я работаю из дома.'],
+['gl','Работа и учёба','učiti','несов. · ja učim · сов. naučiti','учить; учиться','Učimo hrvatski dva puta tjedno.','Мы учим хорватский два раза в неделю.'],
+['gl','Работа и учёба','čitati','несов. · ja čitam · сов. pročitati','читать','Jadranka i Josip čitaju novine.','Ядранка и Йосип читают газету.'],
+['gl','Работа и учёба','dopuniti','сов. · ja dopunim · несов. dopunjavati','дополнить, пополнить','Dopuni rečenicu.','Дополни предложение.'],
+['gl','Работа и учёба','dodijeliti','сов. · ja dodijelim · несов. dodjeljivati','вручить, присудить; назначить','Dodijelili su mu nagradu.','Ему вручили награду.'],
+['gl','Отдых и чувства','pjevati','несов. · ja pjevam','петь','Ona lijepo pjeva.','Она красиво поёт.'],
+['gl','Отдых и чувства','gledati','несов. · ja gledam · сов. pogledati','смотреть','Ljudi gledaju film.','Люди смотрят фильм.'],
+['gl','Отдых и чувства','slaviti','несов. · ja slavim · сов. proslaviti','праздновать, отмечать','Slavim dvadeseti rođendan.','Я праздную двадцатый день рождения.'],
+['gl','Отдых и чувства','uživati','несов. · ja uživam · u + L','наслаждаться','Uživamo u tišini.','Наслаждаемся тишиной.'],
+['gl','Отдых и чувства','maštati','несов. · ja maštam · o + L','мечтать','Maštam o kući na moru.','Мечтаю о доме у моря.'],
+['gl','Отдых и чувства','nadati se','несов. · ja se nadam','надеяться','Nadam se da ćeš doći.','Надеюсь, ты придёшь.'],
+['gl','Время и процесс','početi','сов. · ja počnem · перф. počeo, počela','начать','Kiša je počela padati.','Начался дождь.',1],
+['gl','Время и процесс','nastavljati','несов. · ja nastavljam · сов. nastaviti','продолжать','Nastavljamo tamo gdje smo stali.','Продолжаем с того места, где остановились.'],
+['gl','Время и процесс','završavati','несов. · ja završavam · сов. završiti','заканчивать, завершать','Posao završavam u pet.','Работу заканчиваю в пять.'],
+['gl','Время и процесс','trajati','несов. · ja trajem','длиться','Film traje dva sata.','Фильм длится два часа.'],
+['gl','Время и процесс','kasniti','несов. · ja kasnim','опаздывать','Kasnim 10 minuta.','Опаздываю на 10 минут.'],
+['gl','Время и процесс','ostajati','несов. · ja ostajem · сов. ostati (ostanem)','оставаться','Danas ostajemo kod kuće.','Сегодня мы остаёмся дома.'],
+['gl','Время и процесс','provesti','сов. · ja provedem · несов. provoditi','провести (время)','Vikend smo proveli na moru.','Выходные мы провели на море.'],
+['gl','Время и процесс','navikavati se','несов. · ja se navikavam · сов. naviknuti se · na + A','привыкать','Polako se navikavam na novi grad.','Понемногу привыкаю к новому городу.'],
+['gl','Время и процесс','pokrenuti','сов. · ja pokrenem · прич. pokrenut','запустить, начать (проект, процесс)','Projekt je pokrenut prošle godine.','Проект запустили в прошлом году.'],
+['gl','Время и процесс','pojaviti se','сов. · ja se pojavim · несов. pojavljivati se','появиться','Na kraju se pojavio i Marko.','В конце появился и Марко.'],
+['gl','Память и решения','zaboravljati','несов. · ja zaboravljam · сов. zaboraviti','забывать','Stalno zaboravljam lozinku.','Постоянно забываю пароль.'],
+['gl','Память и решения','pamtiti','несов. · ja pamtim · сов. zapamtiti','помнить, запоминать','Dobro pamtim lica.','Я хорошо запоминаю лица.'],
+['gl','Память и решения','sjećati se','несов. · ja se sjećam · сов. sjetiti se · + G','помнить, вспоминать','Sjećaš li se tog dana?','Ты помнишь тот день?'],
+['gl','Память и решения','odustati','сов. · ja odustanem · перф. odustao · несов. odustajati · od + G','сдаться, отказаться (от чего-то)','Nemoj odustati!','Не сдавайся!',1],
+['gl','Память и решения','odlučiti','сов. · ja odlučim · = donijeti odluku','решить, принять решение','Odlučili smo ostati u Hrvatskoj.','Мы решили остаться в Хорватии.'],
+['gl','Память и решения','odabrati = izabrati','сов. · ja odaberem / izaberem','выбрать','Odaberi jednu opciju.','Выбери один вариант.'],
+['gl','Свойства и состояния','sadržavati','несов. · ja sadržavam','содержать (в себе)','Ovaj sok ne sadržava šećer.','Этот сок не содержит сахара.'],
+['gl','Свойства и состояния','služiti','несов. · ja služim · za + A','служить; использоваться для чего-то','Čemu služi ovaj gumb?','Для чего эта кнопка?'],
+['gl','Свойства и состояния','stajati','несов. · ja stojim · перф. stajao, stajala','стоять; стоить (о цене)','Stajao je na vratima i čekao.','Он стоял в дверях и ждал.',1],
+['gl','Свойства и состояния','obasjavati','несов. · ja obasjavam · 3 л. obasjava · сов. obasjati','освещать, озарять','Sunce obasjava more.','Солнце освещает море.',1],
+['gl','Свойства и состояния','ovisiti','несов. · ja ovisim · o + L','зависеть','Ovisi o mojem raspoloženju.','Зависит от моего настроения.'],
+['gl','Свойства и состояния','štetiti','несов. · ja štetim · + D','вредить','Pušenje šteti zdravlju.','Курение вредит здоровью.'],
+['gl','Свойства и состояния','eksplodirati','двувидовой · ja eksplodiram','взрываться, лопнуть','Balon je eksplodirao.','Воздушный шарик лопнул.'],
+
+['im','Люди и профессии','student / studentica','м. р. / ж. р. · мн. studenti','студент, студентка','Ja sam studentica.','Я студентка.'],
+['im','Люди и профессии','profesor / profesorica','м. р. / ж. р.','преподаватель, профессор','Naša profesorica je iz Splita.','Наша преподавательница из Сплита.'],
+['im','Люди и профессии','tajnik / tajnica','м. р. / ж. р. · мн. tajnici','секретарь','Tajnica je na sastanku.','Секретарь на совещании.'],
+['im','Люди и профессии','pjevač / pjevačica','м. р. / ж. р.','певец, певица','Ona je poznata pjevačica.','Она известная певица.'],
+['im','Люди и профессии','glumac / glumica','м. р. / ж. р. · мн. glumci','актёр, актриса','Glumci su na pozornici.','Актёры на сцене.'],
+['im','Люди и профессии','konobar / konobarica','м. р. / ж. р.','официант, официантка','Konobaru, račun, molim!','Официант, счёт, пожалуйста!'],
+['im','Люди и профессии','kuhar / kuharica','м. р. / ж. р.','повар','Moj brat je kuhar u hotelu.','Мой брат повар в отеле.'],
+['im','Люди и профессии','informatičar / informatičarka','м. р. / ж. р.','программист, айтишник','Artem je informatičar.','Артём айтишник.'],
+['im','Люди и профессии','policajac / policajka','м. р. / ж. р. · мн. policajci','полицейский','Policajac stoji na uglu.','Полицейский стоит на углу.'],
+['im','Люди и профессии','nogometaš','м. р. · мн. nogometaši','футболист','Modrić je poznati nogometaš.','Модрич — известный футболист.'],
+['im','Люди и профессии','novinar / novinarka','м. р. / ж. р.','журналист(ка)','Novinar piše članak.','Журналист пишет статью.'],
+['im','Люди и профессии','liječnik / liječnica','м. р. / ж. р. · мн. liječnici','врач','Moram ići liječniku.','Мне нужно к врачу.'],
+['im','Люди и профессии','zubar / zubarica','м. р. / ж. р.','стоматолог','Sutra idem zubaru.','Завтра иду к стоматологу.'],
+['im','Люди и профессии','prodavač / prodavačica','м. р. / ж. р.','продавец, продавщица','Prodavačica je jako ljubazna.','Продавщица очень вежливая.'],
+['im','Люди и профессии','umjetnik / umjetnica','м. р. / ж. р. · мн. umjetnici','художник, человек искусства','On je umjetnik iz Zagreba.','Он художник из Загреба.'],
+['im','Люди и профессии','političar / političarka','м. р. / ж. р.','политик','Političari puno obećavaju.','Политики много обещают.'],
+['im','Люди и профессии','sportaš / sportašica','м. р. / ж. р. · мн. sportaši','спортсмен, спортсменка','Ona je profesionalna sportašica.','Она профессиональная спортсменка.'],
+['im','Люди и профессии','pisac / spisateljica','м. р. / ж. р. · мн. pisci','писатель, писательница','Tko je tvoj omiljeni pisac?','Кто твой любимый писатель?'],
+['im','Люди и профессии','pjesnik / pjesnikinja','м. р. / ж. р. · мн. pjesnici','поэт, поэтесса','Pjesnik čita svoje pjesme.','Поэт читает свои стихи.'],
+['im','Люди и профессии','menadžer / menadžerica','м. р. / ж. р.','менеджер','Razgovarao sam s menadžerom.','Я поговорил с менеджером.'],
+['im','Люди и профессии','šef / šefica','м. р. / ж. р. · прил. šefičin','начальник, начальница','Moja šefica je na godišnjem odmoru.','Моя начальница в отпуске.'],
+['im','Люди и профессии','zaposlenik / zaposlenica','м. р. / ж. р. · мн. zaposlenici','сотрудник, работник','Tvrtka ima pedeset zaposlenika.','В компании пятьдесят сотрудников.'],
+['im','Люди и профессии','kućanica','ж. р.','домохозяйка','Moja baka je bila kućanica.','Моя бабушка была домохозяйкой.'],
+['im','Люди и профессии','vatrogasac','м. р. · мн. vatrogasci','пожарный','Vatrogasci su brzo stigli.','Пожарные быстро приехали.'],
+['im','Люди и профессии','vojnik','м. р. · мн. vojnici','солдат','Moj djed je bio vojnik.','Мой дедушка был солдатом.'],
+['im','Люди и профессии','svećenik','м. р. · мн. svećenici','священник','Svećenik je u crkvi.','Священник в церкви.'],
+['im','Люди и профессии','predsjednik / predsjednica','м. р. / ж. р. · мн. predsjednici','президент; председатель','Predsjednik je posjetio Split.','Президент посетил Сплит.'],
+['im','Люди и профессии','lovac','м. р. · мн. lovci','охотник','Lovci su u šumi.','Охотники в лесу.'],
+['im','Люди и профессии','plesač / plesačica','м. р. / ж. р.','танцор, танцовщица','Ona je izvrsna plesačica.','Она отличная танцовщица.'],
+['im','Люди','dječak','м. р. · мн. dječaci','мальчик','Dječak se igra u dvorištu.','Мальчик играет во дворе.'],
+['im','Люди','momak','м. р. · мн. momci','парень, юноша','Tko je onaj momak?','Кто тот парень?'],
+['im','Люди','starac','м. р. · мн. starci','старик','Starac sjedi na klupi.','Старик сидит на скамейке.'],
+['im','Люди','ljepotica','ж. р.','красавица','Tvoja kći je prava ljepotica.','Твоя дочь настоящая красавица.'],
+['im','Люди','znanac / znanica','м. р. / ж. р. · мн. znanci','знакомый, знакомая','On je moj stari znanac.','Он мой старый знакомый.'],
+['im','Семья','obitelj','ж. р. (на согласный) · G obitelji','семья','Imam veliku obitelj.','У меня большая семья.'],
+['im','Семья','roditelji','мн. ч.','родители','Roditelji mi žive u Kijevu.','Мои родители живут в Киеве.'],
+['im','Семья','tata','м. р. (склоняется как ж. р.) · прил. tatin','папа','Tata kuha ručak.','Папа готовит обед.'],
+['im','Семья','kći / kćerka','ж. р. · вин. kćer · мн. kćeri / kćerke','дочь','Imam kćer i sina.','У меня дочь и сын.'],
+['im','Семья','djed','м. р. · мн. djedovi','дедушка','Djed živi na selu.','Дедушка живёт в деревне.'],
+['im','Семья','baka','ж. р. · L o baki','бабушка','Idem kod bake.','Я иду к бабушке (в гости).'],
+['im','Семья','suprug / supruga','м. р. / ж. р.','муж, жена (официально)','Ovo je moj suprug.','Это мой муж.'],
+['im','Семья','rođak / rođakinja','м. р. / ж. р. · мн. rođaci','родственник; двоюродный брат','Za Božić dolaze svi rođaci.','На Рождество приезжают все родственники.'],
+['im','Страны и народы','Nijemac / Njemica','м. р. / ж. р. · мн. Nijemci · страна Njemačka','немец, немка','Moj susjed je Nijemac.','Мой сосед немец.'],
+['im','Страны и народы','Bugarin / Bugarka','м. р. / ж. р. · мн. Bugari · страна Bugarska','болгарин, болгарка','Upoznali smo jednog Bugarina.','Мы познакомились с одним болгарином.'],
+['im','Страны и народы','SAD (Sjedinjene Američke Države)','мн. ч. · iz SAD-a · u SAD-u · = Amerika','США','Sestra živi u SAD-u.','Сестра живёт в США.'],
+['im','Страны и народы','Kina','ж. р. · iz Kine · u Kini','Китай','Ovaj mobitel je iz Kine.','Этот телефон из Китая.'],
+['im','Страны и народы','Japan','м. р. · iz Japana · u Japanu','Япония','Želim putovati u Japan.','Хочу поехать в Японию.'],
+['im','Страны и народы','Australija','ж. р. · iz Australije · u Australiji','Австралия','Moj brat živi u Australiji.','Мой брат живёт в Австралии.'],
+['im','Страны и народы','Kanada','ж. р. · iz Kanade · u Kanadi','Канада','Ona dolazi iz Kanade.','Она родом из Канады.'],
+['im','Страны и народы','Brazil','м. р. · iz Brazila · u Brazilu','Бразилия','U Brazilu svi vole nogomet.','В Бразилии все любят футбол.'],
+['im','Страны и народы','Čile','м. р. · iz Čilea · u Čileu','Чили','Čile je jako daleko od Hrvatske.','Чили очень далеко от Хорватии.'],
+['im','Страны и народы','Bosna i Hercegovina','ж. р. · iz BiH · u BiH','Босния и Герцеговина','Sarajevo je glavni grad Bosne i Hercegovine.','Сараево — столица Боснии и Герцеговины.'],
+['im','Страны и народы','Srbija','ж. р. · iz Srbije · u Srbiji','Сербия','Beograd je u Srbiji.','Белград находится в Сербии.'],
+['im','Страны и народы','Mađarska','склон. как прил. · iz Mađarske · u Mađarskoj','Венгрия','Idem u Hrvatsku preko Mađarske.','Еду в Хорватию через Венгрию.'],
+['im','Страны и народы','Austrija','ж. р. · iz Austrije · u Austriji','Австрия','Zimi skijamo u Austriji.','Зимой катаемся на лыжах в Австрии.'],
+['im','Страны и народы','Švicarska','склон. как прил. · u Švicarskoj','Швейцария','Švicarska čokolada je jako dobra.','Швейцарский шоколад очень хороший.'],
+['im','Страны и народы','Italija','ж. р. · iz Italije · u Italiji','Италия','Oni su iz Italije.','Они из Италии.'],
+['im','Страны и народы','Francuska','склон. как прил. · u Francuskoj','Франция','Ljeti putujemo po Francuskoj.','Летом путешествуем по Франции.'],
+['im','Страны и народы','Španjolska','склон. как прил. · u Španjolskoj','Испания','Volim Španjolsku i španjolsku hranu.','Люблю Испанию и испанскую еду.'],
+['im','Страны и народы','Portugal','м. р. · iz Portugala · u Portugalu','Португалия','Lisabon je glavni grad Portugala.','Лиссабон — столица Португалии.'],
+['im','Страны и народы','Belgija','ж. р. · iz Belgije · u Belgiji','Бельгия','Bruxelles je glavni grad Belgije.','Брюссель — столица Бельгии.'],
+['im','Страны и народы','Nizozemska','склон. как прил. · u Nizozemskoj','Нидерланды','Amsterdam je u Nizozemskoj.','Амстердам находится в Нидерландах.'],
+['im','Страны и народы','Švedska','склон. как прил. · u Švedskoj','Швеция','U Švedskoj je zimi jako hladno.','В Швеции зимой очень холодно.'],
+['im','Страны и народы','Grčka','склон. как прил. · u Grčkoj · житель Grk','Греция','Ljetovali smo u Grčkoj.','Летом мы отдыхали в Греции.'],
+['im','Страны и народы','Rusija','ж. р. · iz Rusije · u Rusiji','Россия','Rusija je velika zemlja.','Россия — большая страна.'],
+['im','Страны и народы','Ukrajina','ж. р. · iz Ukrajine · u Ukrajini','Украина','Mi smo iz Ukrajine.','Мы из Украины.'],
+['im','Город и транспорт','autobus','м. р. · мн. autobusi','автобус','Idem na posao autobusom.','Езжу на работу автобусом.'],
+['im','Город и транспорт','tramvaj','м. р. · мн. tramvaji','трамвай','Tramvaj stoji ispred kolodvora.','Трамвай стоит у вокзала.'],
+['im','Город и транспорт','vlak','м. р. · мн. vlakovi','поезд','Vlak kasni pola sata.','Поезд опаздывает на полчаса.'],
+['im','Город и транспорт','avion','м. р. · мн. avioni','самолёт','Avion polijeće u šest.','Самолёт вылетает в шесть.'],
+['im','Город и транспорт','automobil = auto','м. р. · мн. automobili','автомобиль, машина','Imamo novi auto.','У нас новая машина.'],
+['im','Город и транспорт','brod','м. р. · мн. brodovi','корабль, судно, паром','Na otok idemo brodom.','На остров едем на пароме.'],
+['im','Город и транспорт','čamac','м. р. · мн. čamci','лодка','Iznajmili smo čamac.','Мы взяли лодку напрокат.'],
+['im','Город и транспорт','bicikl','м. р. · мн. bicikli','велосипед','Vozim bicikl do posla.','Езжу на велосипеде на работу.'],
+['im','Город и транспорт','grad','м. р. · мн. gradovi','город','Split je moj omiljeni grad.','Сплит — мой любимый город.'],
+['im','Город и транспорт','ulica','ж. р. · мн. ulice','улица','Živimo u mirnoj ulici.','Мы живём на тихой улице.'],
+['im','Город и транспорт','trg','м. р. · мн. trgovi','площадь','Nađemo se na glavnom trgu.','Встретимся на главной площади.'],
+['im','Город и транспорт','park','м. р. · мн. parkovi','парк','Djeca se igraju u parku.','Дети играют в парке.'],
+['im','Город и транспорт','most','м. р. · мн. mostovi','мост','Idemo preko mosta.','Идём через мост.'],
+['im','Город и транспорт','zgrada','ж. р. · мн. zgrade','здание','Stan je u novoj zgradi.','Квартира в новом доме.'],
+['im','Город и транспорт','dvorac','м. р. · мн. dvorci','замок, дворец','Posjetili smo stari dvorac.','Мы посетили старый замок.'],
+['im','Город и транспорт','kazalište','ср. р. · мн. kazališta','театр','Večeras idemo u kazalište.','Сегодня вечером идём в театр.'],
+['im','Город и транспорт','hotel','м. р. · мн. hoteli','отель, гостиница','Hotel je blizu plaže.','Отель рядом с пляжем.'],
+['im','Город и транспорт','trgovina','ж. р. · мн. trgovine','магазин','Ona radi u velikoj trgovini.','Она работает в большом магазине.'],
+['im','Город и транспорт','dućan','м. р. · мн. dućani · = trgovina (разг.)','магазин, лавка','Idem u dućan po kruh.','Иду в магазин за хлебом.'],
+['im','Город и транспорт','tržnica','ж. р. · мн. tržnice','рынок','Subotom kupujemo voće na tržnici.','По субботам покупаем фрукты на рынке.'],
+['im','Город и транспорт','izlog','м. р. · мн. izlozi','витрина','Haljina u izlogu je predivna.','Платье на витрине чудесное.'],
+['im','Дом','kuća','ж. р. · мн. kuće','дом','Kod kuće sam.','Я дома.'],
+['im','Дом','stan','м. р. · мн. stanovi','квартира','Stan je dvosoban.','Квартира двухкомнатная.'],
+['im','Дом','dvorište','ср. р. · мн. dvorišta','двор','U našem dvorištu je stablo.','В нашем дворе растёт дерево.'],
+['im','Дом','vrata','ср. р. · только мн. ч.','дверь','Zatvori vrata, molim te.','Закрой дверь, пожалуйста.'],
+['im','Дом','prozor','м. р. · мн. prozori','окно','Gledam kroz prozor.','Смотрю в окно.'],
+['im','Дом','zid','м. р. · мн. zidovi','стена','Na zidu visi slika.','На стене висит картина.'],
+['im','Дом','krevet','м. р. · мн. kreveti','кровать','Krevet je jako udoban.','Кровать очень удобная.'],
+['im','Дом','stolica','ж. р. · мн. stolice','стул','Sjedni na stolicu.','Садись на стул.'],
+['im','Дом','ormar','м. р. · мн. ormari','шкаф','Odjeća je u ormaru.','Одежда в шкафу.'],
+['im','Дом','ogledalo','ср. р. · мн. ogledala','зеркало','Gleda se u ogledalo.','Смотрится в зеркало.'],
+['im','Дом','jastuk','м. р. · мн. jastuci','подушка','Treba mi još jedan jastuk.','Мне нужна ещё одна подушка.'],
+['im','Дом','tuš','м. р. · мн. tuševi','душ','Tuš ne radi.','Душ не работает.'],
+['im','Дом','perilica rublja / posuđa','ж. р. · разг. veš mašina / suđerica','стиральная / посудомоечная машина','Perilica rublja je opet pokvarena.','Стиральная машина опять сломалась.'],
+['im','Дом','priključak','м. р. · мн. priključci','подключение, разъём, ввод (коммуникаций)','Stan ima priključak za perilicu rublja.','В квартире есть подключение для стиральной машины.'],
+['im','Дом','boravak','м. р. · dnevni boravak — гостиная','пребывание, проживание','Boravak u hotelu bio je ugodan.','Проживание в отеле было приятным.'],
+['im','Вещи','knjiga','ж. р. · L u knjizi','книга','Čitam zanimljivu knjigu.','Читаю интересную книгу.'],
+['im','Вещи','bilježnica','ж. р. · мн. bilježnice','тетрадь, блокнот','Zapiši riječ u bilježnicu.','Запиши слово в тетрадь.'],
+['im','Вещи','olovka','ж. р. · мн. olovke','карандаш; ручка','Imaš li olovku?','У тебя есть ручка?'],
+['im','Вещи','pismo','ср. р. · мн. pisma','письмо','Dobio sam pismo od bake.','Я получил письмо от бабушки.'],
+['im','Вещи','mobitel','м. р. · мн. mobiteli','мобильный телефон','Imam novi mobitel.','У меня новый телефон.'],
+['im','Вещи','računalo','ср. р. · мн. računala','компьютер','Cijeli dan radim na računalu.','Весь день работаю за компьютером.'],
+['im','Вещи','punjač','м. р. · мн. punjači','зарядка, зарядное устройство','Zaboravio sam punjač.','Я забыл зарядку.'],
+['im','Вещи','ključ','м. р. · мн. ključevi','ключ','Gdje su moji ključevi?','Где мои ключи?'],
+['im','Вещи','sat','м. р. · мн. satovi','часы; час','Moj sat kasni pet minuta.','Мои часы отстают на пять минут.'],
+['im','Вещи','torba','ж. р. · мн. torbe','сумка','Torba je preteška.','Сумка слишком тяжёлая.'],
+['im','Вещи','kofer','м. р. · мн. koferi','чемодан','Kofer je spreman.','Чемодан собран.'],
+['im','Вещи','kišobran','м. р. · мн. kišobrani','зонт (от дождя)','Uzmi kišobran, pada kiša.','Возьми зонт, идёт дождь.'],
+['im','Вещи','zastava','ж. р. · мн. zastave','флаг','Hrvatska zastava ima šahovnicu.','На хорватском флаге есть шаховница.'],
+['im','Вещи','slika','ж. р. · мн. slike','картина; фотография','Pokaži mi slike s mora.','Покажи мне фото с моря.'],
+['im','Вещи','igračka','ж. р. · мн. igračke','игрушка','Dijete ima puno igračaka.','У ребёнка много игрушек.'],
+['im','Вещи','igrica','ж. р. · мн. igrice','игра (видео- или детская)','Igra igrice cijeli dan.','Он весь день играет в игры.'],
+['im','Вещи','štap','м. р. · мн. štapovi','палка; трость','Djed hoda sa štapom.','Дедушка ходит с тростью.'],
+['im','Вещи','stvar','ж. р. (на согласный) · мн. stvari','вещь, предмет','Gdje su moje stvari?','Где мои вещи?'],
+['im','Вещи','sitnica','ж. р. · мн. sitnice','мелочь, пустяк','Kupila sam ti jednu sitnicu.','Я купила тебе одну мелочь.'],
+['im','Вещи','poklon','м. р. · мн. pokloni','подарок','Hvala na poklonu!','Спасибо за подарок!'],
+['im','Одежда','naočale','ж. р. · только мн. ч. · sunčane naočale — солнечные очки','очки','Gdje su moje naočale?','Где мои очки?',1],
+['im','Одежда','kaput','м. р. · мн. kaputi','пальто','Obuci kaput, hladno je.','Надень пальто, холодно.'],
+['im','Одежда','haljina','ж. р. · мн. haljine','платье','Ova haljina ti jako stoji.','Это платье тебе очень идёт.'],
+['im','Одежда','odijelo','ср. р. · мн. odijela','костюм (деловой)','Na posao nosi odijelo.','На работу он ходит в костюме.'],
+['im','Одежда','kravata','ж. р. · мн. kravate','галстук','Kravata je hrvatski izum.','Галстук — хорватское изобретение.'],
+['im','Одежда','cipela','ж. р. · мн. cipele','туфля, ботинок','Trebam nove cipele.','Мне нужны новые туфли.'],
+['im','Одежда','kapa','ж. р. · мн. kape','шапка, кепка','Zimi nosim kapu.','Зимой ношу шапку.'],
+['im','Одежда','šešir','м. р. · мн. šeširi','шляпа','Ljeti nosim šešir.','Летом ношу шляпу.'],
+['im','Еда и посуда','doručak','м. р. · мн. doručci','завтрак','Što jedete za doručak?','Что вы едите на завтрак?'],
+['im','Еда и посуда','ručak','м. р. · мн. ručkovi','обед','Ručak je u dva.','Обед в два.'],
+['im','Еда и посуда','večera','ж. р. · мн. večere','ужин','Hvala na večeri!','Спасибо за ужин!'],
+['im','Еда и посуда','mlijeko','ср. р.','молоко','Pijem kavu s mlijekom.','Пью кофе с молоком.'],
+['im','Еда и посуда','jaje','ср. р. · мн. jaja','яйцо','Za doručak jedem dva jaja.','На завтрак ем два яйца.'],
+['im','Еда и посуда','šećer','м. р.','сахар','Kavu pijem bez šećera.','Кофе пью без сахара.'],
+['im','Еда и посуда','pecivo','ср. р. · мн. peciva','булочка, выпечка','Kupi pecivo za doručak.','Купи булочек к завтраку.'],
+['im','Еда и посуда','kifla','ж. р. · мн. kifle','рогалик, булочка','Kifla s čajem je moj doručak.','Рогалик с чаем — мой завтрак.'],
+['im','Еда и посуда','kolač','м. р. · мн. kolači','торт, пирожное','Baka peče kolač.','Бабушка печёт торт.'],
+['im','Еда и посуда','čokolada','ж. р. · мн. čokolade','шоколад','Volim tamnu čokoladu.','Люблю тёмный шоколад.'],
+['im','Еда и посуда','sladoled','м. р.','мороженое','Dva sladoleda, molim.','Два мороженых, пожалуйста.'],
+['im','Еда и посуда','lubenica','ж. р. · мн. lubenice','арбуз','Ljeti jedemo puno lubenica.','Летом едим много арбузов.'],
+['im','Еда и посуда','grožđe','ср. р. (собир.)','виноград','Grožđe je jako slatko.','Виноград очень сладкий.'],
+['im','Еда и посуда','piće','ср. р. · мн. pića','напиток','Što želite za piće?','Что будете пить?'],
+['im','Еда и посуда','pivo','ср. р. · мн. piva','пиво','Jedno pivo, molim.','Одно пиво, пожалуйста.'],
+['im','Еда и посуда','čaša','ж. р. · мн. čaše','стакан, бокал','Čaša bijelog vina, molim.','Бокал белого вина, пожалуйста.'],
+['im','Еда и посуда','šalica','ж. р. · мн. šalice','чашка','Popij šalicu kave.','Выпей чашку кофе.'],
+['im','Еда и посуда','boca','ж. р. · мн. boce','бутылка','Kupi bocu vode.','Купи бутылку воды.'],
+['im','Еда и посуда','vilica','ж. р. · мн. vilice','вилка','Treba mi vilica.','Мне нужна вилка.'],
+['im','Еда и посуда','nož','м. р. · мн. noževi','нож','Nož je tup.','Нож тупой.'],
+['im','Природа','svjetlost','ж. р. (на согласный) · G svjetlosti','свет','Svjetlost prolazi kroz prozor.','Свет проходит через окно.',1],
+['im','Природа','sunce','ср. р.','солнце','Danas sija sunce.','Сегодня светит солнце.'],
+['im','Природа','nebo','ср. р.','небо','Nebo je plavo.','Небо голубое.'],
+['im','Природа','more','ср. р. · L na moru','море','Ljeti smo na moru.','Летом мы на море.'],
+['im','Природа','jezero','ср. р. · мн. jezera','озеро','Plivamo u jezeru.','Мы плаваем в озере.'],
+['im','Природа','polje','ср. р. · мн. polja','поле','Polje je puno suncokreta.','Поле полно подсолнухов.'],
+['im','Природа','brdo','ср. р. · мн. brda','холм, гора','Kuća je na brdu.','Дом стоит на холме.'],
+['im','Природа','šuma','ж. р. · мн. šume','лес','Šetamo po šumi.','Гуляем по лесу.'],
+['im','Природа','selo','ср. р. · мн. sela','деревня, село','Djed živi na selu.','Дедушка живёт в деревне.'],
+['im','Природа','stablo','ср. р. · мн. stabla','дерево','U dvorištu je staro stablo.','Во дворе старое дерево.'],
+['im','Природа','biljka','ж. р. · мн. biljke','растение','Zalijevam biljke svaki dan.','Поливаю растения каждый день.'],
+['im','Природа','cvijeće','ср. р. (собир.) · один: cvijet','цветы','Kupio sam ti cvijeće.','Я купил тебе цветы.'],
+['im','Природа','suncokret','м. р. · мн. suncokreti','подсолнух','Suncokret prati sunce.','Подсолнух следует за солнцем.'],
+['im','Природа','svemir','м. р.','космос, вселенная','Svemir je beskonačan.','Вселенная бесконечна.'],
+['im','Животные','životinja','ж. р. · мн. životinje','животное','Voliš li životinje?','Ты любишь животных?'],
+['im','Животные','mačka','ж. р. · мн. mačke','кошка','Mačka spava na krevetu.','Кошка спит на кровати.'],
+['im','Животные','konj','м. р. · мн. konji','лошадь, конь','Jašemo konje.','Мы катаемся на лошадях.'],
+['im','Животные','vol','м. р. · мн. volovi','вол','Vol vuče kola.','Вол тянет повозку.'],
+['im','Животные','lav','м. р. · мн. lavovi','лев','Lav je kralj životinja.','Лев — царь зверей.'],
+['im','Животные','vuk','м. р. · мн. vukovi','волк','U šumi ima vukova.','В лесу водятся волки.'],
+['im','Животные','slon','м. р. · мн. slonovi','слон','Slon je jako velik.','Слон очень большой.'],
+['im','Животные','miš','м. р. · мн. miševi','мышь','Mačka lovi miša.','Кошка ловит мышь.'],
+['im','Животные','hrčak','м. р. · мн. hrčci','хомяк','Djeca imaju hrčka.','У детей есть хомяк.'],
+['im','Животные','noj','м. р. · мн. nojevi','страус','Noj ne može letjeti.','Страус не умеет летать.'],
+['im','Животные','puž','м. р. · мн. puževi','улитка','Spor je kao puž.','Медленный, как улитка.'],
+['im','Животные','komarac','м. р. · мн. komarci','комар','Ljeti ima puno komaraca.','Летом много комаров.'],
+['im','Работа, учёба, деньги','novac','м. р. · G novca','деньги','Nemam novca.','У меня нет денег.'],
+['im','Работа, учёба, деньги','plaća','ж. р. · мн. plaće','зарплата','Plaću dobivam svakog petnaestog.','Зарплату получаю каждое пятнадцатое.'],
+['im','Работа, учёба, деньги','trošak','м. р. · мн. troškovi','расход, затрата','Troškovi su ovaj mjesec veliki.','Расходы в этом месяце большие.'],
+['im','Работа, учёба, деньги','sastanak','м. р. · мн. sastanci','встреча, совещание','Imam sastanak u deset.','У меня совещание в десять.'],
+['im','Работа, учёба, деньги','odluka','ж. р. · мн. odluke','решение','Donijeli smo odluku.','Мы приняли решение.'],
+['im','Работа, учёба, деньги','uspjeh','м. р. · мн. uspjesi','успех','Puno uspjeha!','Удачи! (Много успехов!)'],
+['im','Работа, учёба, деньги','iskaznica','ж. р. · osobna iskaznica — ID-карта','удостоверение, пропуск, билет (читательский, студенческий)','Trebam vašu osobnu iskaznicu.','Мне нужно ваше удостоверение личности.'],
+['im','Работа, учёба, деньги','poruka','ж. р. · мн. poruke','сообщение','Nisam vidio tvoju poruku.','Я не видел твоё сообщение.'],
+['im','Работа, учёба, деньги','otkriće','ср. р. · мн. otkrića','открытие','To je veliko znanstveno otkriće.','Это большое научное открытие.'],
+['im','Работа, учёба, деньги','jezik','м. р. · мн. jezici','язык','Hrvatski jezik nije lak.','Хорватский язык непростой.'],
+['im','Работа, учёба, деньги','slovo','ср. р. · мн. slova','буква','Č, ć, š i ž su hrvatska slova.','Č, ć, š и ž — хорватские буквы.'],
+['im','Работа, учёба, деньги','riječ','ж. р. (на согласный) · мн. riječi','слово','Znam ovu riječ.','Я знаю это слово.'],
+['im','Работа, учёба, деньги','rečenica','ж. р. · мн. rečenice','предложение (фраза)','Napiši tri rečenice.','Напиши три предложения.'],
+['im','Спорт','teretana','ж. р. · мн. teretane','спортзал, тренажёрный зал','Idem u teretanu.','Иду в спортзал.'],
+['im','Спорт','vježba','ж. р. · мн. vježbe','упражнение; тренировка','Ovo je dobra vježba za leđa.','Это хорошее упражнение для спины.'],
+['im','Спорт','sprava','ж. р. · мн. sprave','тренажёр, спортивный снаряд','Sve sprave su zauzete.','Все тренажёры заняты.'],
+['im','Спорт','uteg','м. р. · мн. utezi','отягощение, вес, гиря','Ovaj uteg mi je pretežak.','Этот вес для меня слишком тяжёлый.'],
+['im','Спорт','bučica','ж. р. · мн. bučice','гантель','Uzmi dvije bučice od pet kila.','Возьми две гантели по пять кило.'],
+['im','Спорт','šipka','ж. р. · мн. šipke','гриф (штанги); перекладина, турник','Šipka teži dvadeset kilograma.','Гриф весит двадцать килограммов.'],
+['im','Спорт','trening snage','м. р. · мн. treninzi snage','силовая тренировка','Trening snage imam utorkom i petkom.','Силовые у меня по вторникам и пятницам.'],
+['im','Спорт','košarka','ж. р.','баскетбол','Igram košarku dva puta tjedno.','Играю в баскетбол два раза в неделю.'],
+['im','Спорт','utakmica','ж. р. · мн. utakmice','матч, игра','Večeras gledamo utakmicu.','Сегодня вечером смотрим матч.'],
+['im','Спорт','natjecanje','ср. р. · мн. natjecanja','соревнование, конкурс','Sutra moram rano ustati jer imam lokalno natjecanje.','Завтра рано вставать: у меня местные соревнования.'],
+['im','Отдых и культура','odmor','м. р. · godišnji odmor — отпуск','отдых','Trebam odmor.','Мне нужен отдых.'],
+['im','Отдых и культура','izlet','м. р. · мн. izleti','экскурсия, поездка на день','U subotu idemo na izlet.','В субботу едем на экскурсию.'],
+['im','Отдых и культура','izložba','ж. р. · мн. izložbe','выставка','Bili smo na izložbi.','Мы были на выставке.'],
+['im','Отдых и культура','proslava','ж. р. · мн. proslave','празднование, праздник (вечеринка)','Proslava je u subotu.','Праздник в субботу.'],
+['im','Отдых и культура','glazba','ж. р.','музыка','Uživam u glazbi.','Наслаждаюсь музыкой.'],
+['im','Отдых и культура','slikanje','ср. р.','рисование, живопись','Slikanje me opušta.','Рисование меня расслабляет.'],
+['im','Отдых и культура','umjetnost','ж. р. (на согласный)','искусство','Zanima me moderna umjetnost.','Меня интересует современное искусство.'],
+['im','Отдых и культура','serija · sezona · epizoda','ж. р.','сериал · сезон · серия','Gledamo treću sezonu, sedmu epizodu.','Смотрим третий сезон, седьмую серию.'],
+['im','Отдых и культура','padobran','м. р. · ср.: suncobran — пляжный зонт','парашют','Skočio je s padobranom.','Он прыгнул с парашютом.'],
+['im','Время и праздники','vrijeme','ср. р. · G vremena','время; погода','Kakvo je vrijeme danas?','Какая сегодня погода?'],
+['im','Время и праздники','podne · ponoć','ср. р. · ж. р.','полдень · полночь','Vidimo se u podne.','Увидимся в полдень.'],
+['im','Время и праздники','tisuća','ж. р. · вин. tisuću','тысяча','Tisuću devetsto devedeset sedme.','В тысяча девятьсот девяносто седьмом (году).'],
+['im','Время и праздники','početak · kraj','м. р.','начало · конец','Na početku je bilo teško.','Вначале было тяжело.'],
+['im','Время и праздники','praznik','м. р. · мн. praznici','светский праздник','Međunarodni dan žena je praznik.','Международный женский день — праздник.'],
+['im','Время и праздники','blagdan','м. р. · мн. blagdani','религиозный праздник','Božić je najveći blagdan.','Рождество — главный религиозный праздник.'],
+['im','Время и праздники','božićno drvce','ср. р. · = božićni bor','рождественская ёлка','Kitimo božićno drvce.','Наряжаем ёлку.'],
+['im','Месяцы','siječanj','м. р. · чего? siječnja · u siječnju','январь','U siječnju je jako hladno.','В январе очень холодно.'],
+['im','Месяцы','veljača','ж. р. · чего? veljače · u veljači','февраль','Rođena sam 23. veljače.','Я родилась 23 февраля.'],
+['im','Месяцы','ožujak','м. р. · чего? ožujka · u ožujku','март','Saša je rođena dvadesetog ožujka.','Саша родилась 20 марта.'],
+['im','Месяцы','travanj','м. р. · чего? travnja · u travnju','апрель','U travnju često pada kiša.','В апреле часто идёт дождь.'],
+['im','Месяцы','svibanj','м. р. · чего? svibnja · u svibnju','май','U svibnju je već toplo.','В мае уже тепло.'],
+['im','Месяцы','lipanj','м. р. · чего? lipnja · u lipnju','июнь','Dolazim u lipnju.','Я приезжаю в июне.'],
+['im','Месяцы','srpanj','м. р. · чего? srpnja · u srpnju','июль','U srpnju idemo na more.','В июле едем на море.'],
+['im','Месяцы','kolovoz','м. р. · чего? kolovoza · u kolovozu','август','Kolovoz je najtopliji mjesec.','Август — самый тёплый месяц.'],
+['im','Месяцы','rujan','м. р. · чего? rujna · u rujnu','сентябрь','U rujnu djeca idu u školu.','В сентябре дети идут в школу.'],
+['im','Месяцы','listopad','м. р. · чего? listopada · u listopadu','октябрь','Artem je rođen četrnaestog listopada.','Артём родился 14 октября.'],
+['im','Месяцы','studeni','склон. как прил. · чего? studenog · u studenom','ноябрь','Čujemo se dvadeset prvog studenog.','Созвонимся 21 ноября.'],
+['im','Месяцы','prosinac','м. р. · чего? prosinca · u prosincu','декабрь','U prosincu slavimo Božić.','В декабре празднуем Рождество.'],
+['im','Тело','prst','м. р. · мн. prsti · вин. мн. prste','палец','Prekriži prste za mene!','Держи за меня кулачки! (скрести пальцы)',1],
+['im','Тело','suza','ж. р. · мн. suze','слеза','U očima su joj bile suze.','У неё в глазах стояли слёзы.',1],
+['im','Здоровье и общество','prehlada','ж. р. · прил. prehlađen','простуда','Imam prehladu. = Prehlađen sam.','Я простужен.'],
+['im','Здоровье и общество','pretilost','ж. р. (на согласный)','ожирение','Pretilost je veliki problem.','Ожирение — большая проблема.'],
+['im','Здоровье и общество','raspoloženje','ср. р.','настроение','Imam dobro raspoloženje.','У меня хорошее настроение.'],
+['im','Здоровье и общество','sreća','ж. р.','счастье; удача','Sretno! Puno sreće!','Удачи! Много счастья!'],
+['im','Здоровье и общество','dojam','м. р. · мн. dojmovi','впечатление','Kakav je tvoj dojam?','Какое у тебя впечатление?'],
+['im','Здоровье и общество','tišina','ж. р.','тишина','Uživam u tišini.','Наслаждаюсь тишиной.'],
+['im','Здоровье и общество','rod','м. р. · мн. rodovi','род (грамматический; семейный)','Koji je rod ove riječi?','Какого рода это слово?'],
+['im','Здоровье и общество','utapanje','ср. р. · от utapati se — тонуть','утопление','Spasioci su ga spasili od utapanja.','Спасатели спасли его, когда он тонул.'],
+['im','Здоровье и общество','rat','м. р. · мн. ratovi','война','Rat je počeo 2022.','Война началась в 2022 году.'],
+['im','Здоровье и общество','invazija','ж. р.','вторжение','Invazija je počela u veljači.','Вторжение началось в феврале.'],
+['im','Здоровье и общество','umjetna inteligencija','ж. р. · сокр. UI','искусственный интеллект','Umjetna inteligencija mi pomaže učiti.','Искусственный интеллект помогает мне учиться.'],
+
+['pr','Оценка','odličan','odlična, odlično · = izvrstan','отличный','To je odlična ideja!','Это отличная идея!'],
+['pr','Оценка','fantastičan','fantastična, fantastično','фантастический, потрясающий','Koncert je bio fantastičan.','Концерт был потрясающий.'],
+['pr','Оценка','predivan','predivna, predivno','чудесный, прекрасный','Imamo predivan pogled na more.','У нас чудесный вид на море.'],
+['pr','Оценка','kvalitetan','kvalitetna, kvalitetno','качественный','Ovo je kvalitetan proizvod.','Это качественный продукт.'],
+['pr','Оценка','povoljan','povoljna, povoljno · мн. povoljni','выгодный, доступный по цене; благоприятный','Našli smo stan po povoljnoj cijeni.','Мы нашли квартиру по выгодной цене.'],
+['pr','Оценка','skup ↔ jeftin','skupa ↔ jeftina · сравн. skuplji ↔ jeftiniji','дорогой ↔ дешёвый','Split je skup grad.','Сплит — дорогой город.'],
+['pr','Оценка','vodeći','vodeća, vodeće','ведущий, лидирующий','To je jedna od vodećih tvrtki u Hrvatskoj.','Это одна из ведущих компаний в Хорватии.'],
+['pr','Оценка','drag','draga, drago · сравн. draži','милый, дорогой (сердцу)','Drago mi je!','Очень приятно! (при знакомстве)'],
+['pr','Свойства','jednostavan ↔ kompliciran','jednostavna ↔ komplicirana','простой ↔ сложный, запутанный','Zadatak je jednostavan.','Задание простое.'],
+['pr','Свойства','spor ↔ brz','spora ↔ brza · сравн. sporiji ↔ brži','медленный ↔ быстрый','Internet je danas spor.','Интернет сегодня медленный.'],
+['pr','Свойства','težak','teška, teško','тяжёлый; трудный','Hrvatska gramatika je teška.','Хорватская грамматика трудная.'],
+['pr','Свойства','čvrst','čvrsta, čvrsto · сравн. čvršći','твёрдый, крепкий','Krevet je previše čvrst.','Кровать слишком жёсткая.'],
+['pr','Свойства','dugačak ↔ kratak','dugačka ↔ kratka','длинный ↔ короткий','Ovo je dugačka rečenica.','Это длинное предложение.'],
+['pr','Свойства','suvremen','suvremena, suvremeno','современный','Stan je suvremeno uređen.','Квартира современно обставлена.'],
+['pr','Свойства','moderan','moderna, moderno','модный, современный','Ima moderan stil.','У неё модный стиль.'],
+['pr','Свойства','detaljan','detaljna, detaljno','детальный, подробный','Trebam detaljan plan.','Мне нужен подробный план.'],
+['pr','Свойства','sveobuhvatan','sveobuhvatna, sveobuhvatno','всеобъемлющий, исчерпывающий','Ovo je sveobuhvatan pregled gramatike.','Это полный обзор грамматики.'],
+['pr','Свойства','fleksibilan','fleksibilna, fleksibilno','гибкий','Imam fleksibilno radno vrijeme.','У меня гибкий график.'],
+['pr','Свойства','isti','ista, isto','тот же, одинаковый','Imamo isti mobitel.','У нас одинаковые телефоны.'],
+['pr','Свойства','različit','različita, različito · мн. različiti','разный, различный','Imamo različite ukuse.','У нас разные вкусы.'],
+['pr','Свойства','posljednji = zadnji','posljednja = zadnja','последний','Ovo je zadnji vlak.','Это последний поезд.'],
+['pr','Свойства','divlji','divlja, divlje','дикий','Kupali smo se na divljoj plaži.','Мы купались на диком пляже.'],
+['pr','Свойства','kupaći','kupaća, kupaće','купальный','Ne zaboravi kupaći kostim!','Не забудь купальник!'],
+['pr','Погода и вкус','hladan','hladna, hladno','холодный','Voda je još hladna.','Вода ещё холодная.'],
+['pr','Погода и вкус','sunčan','sunčana, sunčano','солнечный','Sutra će biti sunčan dan.','Завтра будет солнечный день.'],
+['pr','Погода и вкус','kiseo','kisela, kiselo','кислый','Limun je kiseo.','Лимон кислый.'],
+['pr','Характер','ljubazan','ljubazna, ljubazno','вежливый, любезный','Konobar je bio jako ljubazan.','Официант был очень вежлив.'],
+['pr','Характер','društven','društvena, društveno','общительный; общественный','Ona je jako društvena.','Она очень общительная.'],
+['pr','Характер','komunikativan','komunikativna, komunikativno','коммуникабельный, общительный','Tražimo komunikativnu osobu.','Ищем коммуникабельного человека.'],
+['pr','Характер','ležeran','ležerna, ležerno','непринуждённый, расслабленный','Atmosfera je bila ležerna.','Атмосфера была непринуждённой.'],
+['pr','Характер','marljiv ↔ lijen','marljiva ↔ lijena','трудолюбивый ↔ ленивый','Moj brat je jako marljiv.','Мой брат очень трудолюбивый.'],
+['pr','Характер','strog ↔ blag','stroga ↔ blaga','строгий ↔ мягкий','Naša učiteljica nije stroga.','Наша учительница не строгая.'],
+['pr','Характер','tužan ↔ veseo','tužna ↔ vesela','грустный ↔ весёлый','Zašto si tako tužan?','Почему ты такой грустный?'],
+['pr','Характер','znatiželjan = radoznao','znatiželjna = radoznala','любопытный','Djeca su jako znatiželjna.','Дети очень любопытные.'],
+['pr','Состояние и здоровье','siguran','sigurna, sigurno','уверенный; безопасный','Nisam siguran.','Я не уверен.'],
+['pr','Состояние и здоровье','umoran','umorna, umorno','уставший','Danas sam jako umorna.','Сегодня я очень устала.'],
+['pr','Состояние и здоровье','zadovoljan','zadovoljna, zadovoljno','довольный','Zadovoljni smo stanom.','Мы довольны квартирой.'],
+['pr','Состояние и здоровье','sretan','sretna, sretno','счастливый','Sretan rođendan!','С днём рождения!'],
+['pr','Состояние и здоровье','gladan','gladna, gladno','голодный','Jesi li gladan?','Ты голоден?'],
+['pr','Состояние и здоровье','bolestan ↔ zdrav','bolesna ↔ zdrava','больной ↔ здоровый','Danas sam bolestan.','Сегодня я болею.'],
+['pr','Состояние и здоровье','mršav ↔ debeo','mršava ↔ debela','худой ↔ толстый','Mačak je postao debeo.','Кот растолстел.'],
+
+['pl','Время','sada (sad)','наречие','сейчас','Sada nemam vremena.','Сейчас у меня нет времени.'],
+['pl','Время','danas · sutra · jučer','наречия','сегодня · завтра · вчера','Jučer sam bio kod kuće, a sutra idem na posao.','Вчера я был дома, а завтра иду на работу.'],
+['pl','Время','prekjučer · prekosutra','наречия','позавчера · послезавтра','Vidimo se prekosutra.','Увидимся послезавтра.'],
+['pl','Время','ujutro · navečer','наречия','утром · вечером','Trčat ćemo ujutro.','Побегаем утром.'],
+['pl','Время','jutros · večeras · sinoć','наречия','сегодня утром · сегодня вечером · вчера вечером','Sinoć smo bili u kinu.','Вчера вечером мы были в кино.'],
+['pl','Время','uvijek','наречие','всегда','Uvijek pijem kavu ujutro.','Я всегда пью кофе утром.'],
+['pl','Время','često · ponekad','наречия','часто · иногда','Često kuham, a ponekad jedemo vani.','Часто готовлю, а иногда едим вне дома.'],
+['pl','Время','redovito','наречие','регулярно','Redovito idem u teretanu.','Я регулярно хожу в зал.'],
+['pl','Время','stalno','наречие','постоянно, всё время','Stalno kasniš!','Ты всё время опаздываешь!'],
+['pl','Время','već · još','наречия','уже · ещё','Već je kasno, a još nisam večerao.','Уже поздно, а я ещё не ужинал.'],
+['pl','Время','onda','наречие','потом, затем; тогда','Prvo ručamo, onda idemo na plažu.','Сначала пообедаем, потом пойдём на пляж.'],
+['pl','Время','dugo ↔ kratko','наречия','долго ↔ недолго, коротко','Dugo te nisam vidio!','Давно тебя не видел!'],
+['pl','Время','dnevno · tjedno · mjesečno · godišnje','наречия','в день · в неделю · в месяц · в год','Dva puta tjedno igram tenis.','Два раза в неделю играю в теннис.'],
+['pl','Время','zimi · ljeti','наречия · но: u jesen, u proljeće','зимой · летом','Ljeti smo na moru.','Летом мы на море.'],
+['pl','Место','ovdje ↔ tamo','наречия','здесь, тут ↔ там','Ovdje je lijepo, a tamo je gužva.','Здесь красиво, а там толпа.'],
+['pl','Место','gore ↔ dolje','наречия','наверху, вверх ↔ внизу, вниз','Stan je gore, na trećem katu.','Квартира наверху, на третьем этаже.'],
+['pl','Место','lijevo ↔ desno','наречия','налево, слева ↔ направо, справа','Skrenite lijevo.','Поверните налево.'],
+['pl','Место','blizu ↔ daleko','наречия · blizu + G','близко ↔ далеко','Hotel je blizu plaže.','Отель недалеко от пляжа.'],
+['pl','Место','natrag','наречие','назад, обратно','Vraćam se natrag za sat vremena.','Вернусь обратно через час.'],
+['pl','Как?','brzo ↔ polako','наречия','быстро ↔ медленно','Govorite polako, molim.','Говорите медленно, пожалуйста.'],
+['pl','Как?','odlično · izvrsno','наречия','отлично','Odlično govoriš hrvatski!','Ты отлично говоришь по-хорватски!'],
+['pl','Как?','lijepo','наречие','красиво; хорошо','Lijepo pjevaš.','Ты красиво поёшь.'],
+['pl','Как?','loše','наречие','плохо','Danas se osjećam loše.','Сегодня я плохо себя чувствую.'],
+['pl','Как?','glasno','наречие','громко','Ne pričaj tako glasno.','Не говори так громко.'],
+['pl','Как?','jeftino ↔ skupo','наречия','дёшево ↔ дорого','Tu je sve jako skupo.','Здесь всё очень дорого.'],
+['pl','Как?','zanimljivo','наречие','интересно','Bilo je jako zanimljivo.','Было очень интересно.'],
+['pl','Как?','smiješno','наречие','смешно','To nije smiješno!','Это не смешно!'],
+['pl','Как?','jedva','наречие','едва, с трудом, еле','Jedva sam stigao na vlak.','Я еле успел на поезд.',1],
+['pl','Как?','jako','наречие','очень; сильно','Jako mi se sviđa.','Мне очень нравится.'],
+['pl','Количество','puno = mnogo','наречия · + G','много','Imam puno posla.','У меня много работы.'],
+['pl','Количество','nekoliko','+ G мн. ч.','несколько','Ostajemo nekoliko dana.','Мы остаёмся на несколько дней.'],
+['pl','Оценка и уступка','naravno','наречие','конечно, разумеется','Naravno da ću doći!','Конечно, я приду!'],
+['pl','Оценка и уступка','stvarno','наречие','действительно, правда, реально','Stvarno? Ne vjerujem!','Правда? Не верю!'],
+['pl','Оценка и уступка','baš','частица','именно, прямо; очень','Baš je lijepo! · Došao je baš sad.','Очень красиво! · Он пришёл прямо сейчас.'],
+['pl','Оценка и уступка','možda','наречие','может быть, возможно','Možda dođem sutra.','Может, приду завтра.'],
+['pl','Оценка и уступка','nažalost','наречие','к сожалению','Nažalost, ne mogu doći.','К сожалению, я не могу прийти.'],
+['pl','Оценка и уступка','isto','наречие','тоже; то же самое','I ja isto!','И я тоже!'],
+['pl','Оценка и уступка','bar (barem)','частица','хотя бы, по крайней мере','Pročitaj bar jednu stranicu dnevno.','Читай хотя бы одну страницу в день.'],
+['pl','Оценка и уступка','ipak','частица','всё-таки, тем не менее','Ipak dolazim.','Я всё-таки приду.'],
+['pl','Вопросы','zašto','вопросительное наречие','почему, зачем','Zašto kasniš?','Почему ты опаздываешь?'],
+
+['mz','Притяжательные','njegov · njezin · njihov','njegova, njegovo · njezina · njihova','его · её · их','Njegova žena je iz Splita.','Его жена из Сплита.'],
+['mz','Неопределённые','neki','neka, neko · мн. neki','какой-то, некоторый','Imate li neka pitanja?','У вас есть какие-нибудь вопросы?'],
+['mz','Неопределённые','nešto','G nečega','что-то, что-нибудь','Želiš li nešto popiti?','Хочешь что-нибудь выпить?'],
+
+['ve','Причина и следствие','jer','союз причины','потому что, так как','Ne dolazim jer sam bolestan.','Не приду, потому что болею.'],
+['ve','Причина и следствие','pa','союз','и (затем); поэтому','Bio sam umoran, pa sam rano legao.','Я устал, поэтому рано лёг.'],
+['ve','Причина и следствие','tako da','союз следствия','так что, поэтому','Kasnim, tako da počnite bez mene.','Я опаздываю, так что начинайте без меня.'],
+['ve','Причина и следствие','da','союз','что; чтобы','Mislim da je to dobra ideja.','Думаю, что это хорошая идея.'],
+['ve','Условие и уступка','ako','условный союз','если','Ako imaš vremena, dođi.','Если у тебя есть время, приходи.'],
+['ve','Условие и уступка','iako','уступительный союз','хотя, несмотря на то что','Iako pada kiša, idemo u šetnju.','Хотя идёт дождь, мы идём гулять.'],
+['ve','Противопоставление','nego','союз','а (после отрицания); чем (при сравнении)','Nije spor, nego brz. · Brži je nego ja.','Он не медленный, а быстрый. · Он быстрее, чем я.'],
+
+['iz','Вежливость','izvoli · izvolite','ты · вы','пожалуйста (протягивая что-то); прошу; слушаю вас','Izvolite, vaša kava.','Пожалуйста, ваш кофе.'],
+['iz','Вежливость','molim','—','пожалуйста (в просьбе); прошу прощения?','Jednu kavu, molim.','Один кофе, пожалуйста.'],
+['iz','Вежливость','nema na čemu','—','не за что','Hvala! — Nema na čemu.','Спасибо! — Не за что.'],
+['iz','Вежливость','oprosti · oprostite','ты · вы','извини(те), прости(те)','Oprostite, gdje je kolodvor?','Простите, где вокзал?'],
+['iz','Вежливость','žao mi je','—','мне жаль, сожалею','Žao mi je, ne mogu doći.','Мне жаль, я не смогу прийти.'],
+['iz','Вежливость','nema veze','—','ничего страшного, неважно','Zaboravio sam. — Nema veze.','Я забыл. — Ничего страшного.'],
+['iz','Вежливость','Živjeli!','тост','Ваше здоровье! Будем!','Živjeli! Za nas!','Будем! За нас!'],
+['iz','Вежливость','uživajte','имп. от uživati','наслаждайтесь, приятного отдыха','Uživajte u odmoru!','Хорошего отдыха!'],
+['iz','Вежливость','čuvajte se','имп. · ты: čuvaj se','берегите себя','Doviđenja, čuvajte se!','До свидания, берегите себя!'],
+['iz','Вежливость','ugodan dan / vikend','вин. п.','хорошего дня / хороших выходных','Ugodan vikend!','Хороших выходных!'],
+['iz','Вежливость','Što je novo? · ništa posebno','—','Что нового? · ничего особенного','Što je novo? — Ništa posebno.','Что нового? — Ничего особенного.'],
+['iz','Реакции','zar ne?','вопрос-подтверждение','не так ли? правда?','Lijepo je ovdje, zar ne?','Здесь красиво, правда?'],
+['iz','Реакции','Požurite!','имп. от požuriti','Поторопитесь! Поспешите!','Požurite, trgovina se zatvara!','Поторопитесь, магазин закрывается!'],
+['iz','Реакции','nemam pojma','разг.','понятия не имею','Gdje je Marko? — Nemam pojma.','Где Марко? — Понятия не имею.'],
+['iz','Реакции','nema frke','разг. = nema problema','без проблем','Nema frke, sve je u redu.','Без проблем, всё в порядке.'],
+['iz','Реакции','meni je svejedno','нейтр.','мне всё равно','Kava ili čaj? — Meni je svejedno.','Кофе или чай? — Мне всё равно.'],
+['iz','Реакции','baš šteta','—','очень жаль, как жаль','Ne možeš doći? Baš šteta!','Не сможешь прийти? Очень жаль!'],
+['iz','Реакции','biti u pravu','ja sam u pravu','быть правым','Imaš pravo, ti si u pravu.','Ты прав.'],
+['iz','Учёба','Kako se kaže…?','—','Как сказать…?','Kako se kaže «зонт» na hrvatskom?','Как по-хорватски «зонт»?'],
+['iz','Учёба','kao primjer','—','в качестве примера','Uzmimo ovu rečenicu kao primjer.','Возьмём это предложение как пример.'],
+['iz','Учёба','prvi put','—','в первый раз','Prvi put sam u Hrvatskoj.','Я в Хорватии в первый раз.'],
+['iz','Время и место','sat vremena','= jedan sat','один час (по длительности)','Čekam te već sat vremena!','Жду тебя уже целый час!'],
+['iz','Время и место','diljem svijeta','—','по всему миру','Hrvatsku posjećuju ljudi diljem svijeta.','Хорватию посещают люди со всего мира.'],
+['iz','О людях','dolaziti iz','ja dolazim iz + G','быть родом из','Dolazim iz Ukrajine.','Я родом из Украины.'],
+['iz','О людях','od malih nogu','идиома','с малых лет, с детства','Plivam od malih nogu.','Я плаваю с детства.'],
+['iz','О людях','prava Hrvatica','ж. р. · м. р. pravi Hrvat','настоящая хорватка','Kuhaš kao prava Hrvatica!','Ты готовишь как настоящая хорватка!'],
+['iz','Деньги','kupiti na rate / na kredit','—','купить в рассрочку / в кредит','Auto smo kupili na rate.','Машину мы купили в рассрочку.'],
+['iz','Деньги','platiti karticom / gotovinom','инструментал','заплатить картой / наличными','Mogu li platiti karticom?','Можно заплатить картой?']
+];
+const $=i=>document.getElementById(i);
+const norm=s=>s.toLowerCase().replace(/[čć]/g,'c').replace(/š/g,'s').replace(/ž/g,'z').replace(/đ/g,'d').replace(/ё/g,'е');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st={t:'all',s:'all',q:'',quiz:false,full:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem('hr-dict')||'{}'));st.q='';if(st.quiz===true)st.quiz='ru';if(st.quiz!=='ru'&&st.quiz!=='hr')st.quiz=false}catch(e){}
+const save=()=>{try{localStorage.setItem('hr-dict',JSON.stringify({t:st.t,s:st.s,quiz:st.quiz,full:st.full}))}catch(e){}};
+
+function chips(){
+  const tc=k=>W.filter(w=>k==='all'||(k==='new'?w[7]:w[0]===k)).length;
+  $('types').innerHTML=[['all','Все'],['new','Новые']].concat(Object.entries(T)).map(([k,n])=>`<button data-t="${k}" class="${st.t===k?'on':''}">${n}<span>${tc(k)}</span></button>`).join('');
+  const pool=W.filter(w=>st.t==='all'||(st.t==='new'?w[7]:w[0]===st.t));
+  const subs=[...new Set(pool.map(w=>w[1]))];
+  if(st.s!=='all'&&!subs.includes(st.s))st.s='all';
+  const flat=st.t==='all'||st.t==='new';
+  $('subs').hidden=flat;
+  $('subs').innerHTML=flat?'':[['all','Все группы',pool.length]].concat(subs.map(s=>[s,s,pool.filter(w=>w[1]===s).length])).map(([k,n,c])=>`<button data-s="${esc(k)}" class="${st.s===k?'on':''}">${esc(n)}<span>${c}</span></button>`).join('');
+}
+function rows(){
+  const q=norm(st.q.trim());
+  return W.filter(w=>(st.t==='all'||(st.t==='new'?w[7]:w[0]===st.t))&&(st.s==='all'||w[1]===st.s)&&(!q||norm(w[2]+' '+w[4]+' '+w[5]+' '+w[6]).includes(q)));
+}
+function draw(){
+  chips();
+  const r=rows();
+  $('hint').textContent=st.quiz==='ru'?'Тренировка: вспомните перевод и нажмите на строку, чтобы проверить.':st.quiz==='hr'?'Тренировка наоборот: вспомните хорватское слово и нажмите на строку, чтобы проверить.':`Слов: ${r.length}. Нажмите на слово — откроются грамматика и пример.`;
+  if(!r.length){$('list').innerHTML='<p class="empty">Ничего не найдено. Попробуйте другое слово или сбросьте фильтр.</p>';return}
+  const groups=[];
+  r.forEach(w=>{const key=(st.t==='all'||st.t==='new'?T[w[0]]+' · ':'')+w[1];let g=groups.find(x=>x.k===key);if(!g)groups.push(g={k:key,items:[]});g.items.push(w)});
+  $('list').className=(st.quiz?'q'+st.quiz+' ':'')+(st.full?'full':'');
+  $('list').innerHTML=groups.map(g=>`<div class="grp"><h3>${esc(g.k)}<small>${g.items.length}</small></h3><div class="cards">${g.items.map(w=>`<button class="w"><span><span class="hr">${esc(w[2])}</span>${w[7]?'<em class="nw">new</em>':''}</span><span class="ru">${esc(w[4])}</span><span class="d"><span class="m">${esc(w[3])}</span><i>${esc(w[5])}</i><span>${esc(w[6])}</span></span></button>`).join('')}</div></div>`).join('');
+}
+$('types').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.t=b.dataset.t;st.s='all';save();draw()});
+$('subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.s=b.dataset.s;save();draw()});
+$('q').addEventListener('input',e=>{st.q=e.target.value;draw()});
+const qbtn=()=>{$('quiz').setAttribute('aria-pressed',st.quiz==='ru');$('quizhr').setAttribute('aria-pressed',st.quiz==='hr')};
+const setQ=m=>{st.quiz=st.quiz===m?false:m;qbtn();save();draw()};
+$('quiz').addEventListener('click',()=>setQ('ru'));
+$('quizhr').addEventListener('click',()=>setQ('hr'));
+$('list').addEventListener('click',e=>{const c=e.target.closest('.w');if(c)c.classList.toggle('open')});
+$('full').addEventListener('click',()=>{st.full=!st.full;$('full').setAttribute('aria-pressed',st.full);save();draw()});
+$('full').setAttribute('aria-pressed',!!st.full);
+qbtn();
+addEventListener('claude:export',e=>e.detail.setRows('#list',rows().map(w=>({'Слово':w[2]+(w[7]?' (new)':''),'Часть речи':T[w[0]],'Группа':w[1],'Грамматика':w[3],'Перевод':w[4],'Пример':w[5]+' — '+w[6]}))));
+
+// вкладки и навигация
+const topics=[...document.querySelectorAll('.topic')].map(a=>a.id);
+function show(v){
+  const d=v==='rjecnik';
+  $('gram').hidden=d;$('dict').hidden=!d;
+  $('tab-g').setAttribute('aria-selected',!d);$('tab-d').setAttribute('aria-selected',d);
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h==='rjecnik'){show('rjecnik');draw()}
+  else{show('gramatika');if(topics.includes(h))$(h).scrollIntoView()}
+}
+document.querySelector('nav.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;location.hash=b.dataset.v;scrollTo(0,0)});
+addEventListener('hashchange',route);
+const links=[...document.querySelectorAll('.side a')];
+const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+en.target.id;l.classList.toggle('on',on);if(on&&innerWidth<=900)l.scrollIntoView({block:'nearest',inline:'center'})})}})},{rootMargin:'-20% 0px -70% 0px'});
+topics.forEach(id=>spy.observe($(id)));
+const up=$('up');
+const upShow=()=>{up.hidden=scrollY<400};
+addEventListener('scroll',upShow,{passive:true});upShow();
+up.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion:reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'})});
+draw();route();
+}
+</script>
+</body>
+</html>
