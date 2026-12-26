@@ -800,7 +800,7 @@ td b,.ex b{color:var(--ink)}
 
 <script>
 {
-const T={gl:'Глаголы',im:'Существительные',pr:'Прилагательные',pl:'Наречия и частицы',mz:'Местоимения',ve:'Союзы',iz:'Выражения'};
+const T={gl:'Глаголы',im:'Существительные',pr:'Прилагательные',pl:'Наречия и частицы',mz:'Местоимения',pg:'Предлоги',ve:'Союзы',iz:'Выражения'};
 // [тип, группа, слово, грамматика, перевод, пример, перевод примера]
 const W=[
 ['gl','Спорт','vježbati','несов. · ja vježbam','тренироваться, заниматься спортом; упражняться','Vježbam tri puta tjedno.','Я тренируюсь три раза в неделю.'],
@@ -809,15 +809,20 @@ const W=[
 ['gl','Спорт','raditi iskorake / zakorake','несов. · ja radim iskorake','делать выпады вперёд / назад','Napravi deset iskoraka svakom nogom.','Сделай десять выпадов каждой ногой.'],
 ['gl','Спорт','raditi trbušnjake','несов. · ja radim trbušnjake','качать пресс','Nakon treninga radim trbušnjake.','После тренировки качаю пресс.'],
 ['gl','Спорт','skijati','несов. · ja skijam','кататься на лыжах','Iva, Anita i Leon skijaju.','Ива, Анита и Леон катаются на лыжах.'],
-['gl','Движение','doći','сов. · ja dođem · перф. došao · несов. dolaziti (dolazim)','прийти, приехать','Možeš li doći malo ranije?','Можешь прийти чуть раньше?'],
+['gl','Движение','doći','сов. · ja dođem · перф. došao · несов. dolaziti (dolazim)','прийти, приехать','Možeš li doći malo ranije?','Можешь прийти чуть раньше?',1],
 ['gl','Движение','silaziti','несов. · ja silazim · сов. sići (siđem)','спускаться; выходить (из транспорта)','Silazim na sljedećoj stanici.','Я выхожу на следующей остановке.'],
-['gl','Движение','ući','сов. · ja uđem · несов. ulaziti (ulazim)','войти, зайти','Uđite slobodno!','Заходите, не стесняйтесь!'],
+['gl','Движение','ući','сов. · ja uđem · перф. ušao, ušli · несов. ulaziti (ulazim)','войти, зайти','Uđite slobodno!','Заходите, не стесняйтесь!',1],
 ['gl','Движение','vraćati se','несов. · ja se vraćam · сов. vratiti se (vratim se)','возвращаться','Vraćam se kući jako kasno.','Возвращаюсь домой очень поздно.'],
 ['gl','Движение','požuriti (se)','сов. · ja (se) požurim · несов. žuriti (se) (žurim)','поторопиться, поспешить','Požurite, vlak polazi za pet minuta!','Поторопитесь, поезд отходит через пять минут!'],
 ['gl','Движение','hodati','несов. · ja hodam','ходить (пешком), гулять','Sportaši hodaju po parku.','Спортсмены ходят по парку.'],
 ['gl','Движение','voziti','несов. · ja vozim','водить (машину); везти','Voziš li auto?','Ты водишь машину?'],
 ['gl','Движение','stići','сов. · ja stignem · перф. stigao, stigli · несов. stizati (stižem)','прибыть, добраться; успеть','Stigli smo u Split navečer.','Мы добрались до Сплита вечером.',1],
-['gl','Движение','prolaziti','несов. · ja prolazim · 3 л. prolazi · сов. proći (prođem)','проходить; проезжать (мимо, через)','Vrijeme brzo prolazi.','Время быстро проходит.',1],
+['gl','Движение','prolaziti','несов. · ja prolazim · 3 л. prolazi · перф. prolazili · сов. proći (prođem, 3 л. prođe)','проходить; проезжать (мимо, через)','Vrijeme brzo prolazi.','Время быстро проходит.',1],
+['gl','Движение','polaziti','несов. · ja polazim · 3 л. polazi · сов. poći (pođem)','отправляться (о транспорте), отходить','Autobus polazi u deset.','Автобус отправляется в десять.',1],
+['gl','Движение','krenuti','сов. · ja krenem · перф. krenuo · несов. kretati (krećem)','тронуться, отправиться','Vlak je krenuo na vrijeme.','Поезд тронулся вовремя.',1],
+['gl','Движение','izaći','сов. · ja izađem · перф. izašao, izašli · несов. izlaziti (izlazim)','выйти','Izašli smo iz autobusa.','Мы вышли из автобуса.',1],
+['gl','Движение','popeti se','сов. · ja se popnem · перф. popeo se · несов. penjati se (penjem se)','подняться, залезть','Popeli smo se na brdo.','Мы поднялись на холм.',1],
+['gl','Движение','baciti','сов. · ja bacim · перф. bacio · несов. bacati (bacam)','бросить, кинуть','Bacio je loptu psu.','Он бросил мяч собаке.',1],
 ['gl','Движение','provući (se)','сов. · ja provučem · перф. provukao · несов. provlačiti','протащить, просунуть; (se) протиснуться, пролезть','Provukao se kroz gužvu.','Он протиснулся сквозь толпу.',1],
 ['gl','Речь и общение','ponavljati','несов. · ja ponavljam · сов. ponoviti (ponovim)','повторять / повторить','Možete li ponoviti, molim?','Можете повторить, пожалуйста?'],
 ['gl','Речь и общение','ispričavati se','несов. · ja se ispričavam · сов. ispričati se','извиняться','Ispričavam se zbog kašnjenja.','Извините за опоздание.'],
@@ -845,7 +850,10 @@ const W=[
 ['gl','Быт и покупки','tražiti','несов. · ja tražim','искать; просить','Tražim ključeve.','Я ищу ключи.'],
 ['gl','Быт и покупки','napraviti','сов. · ja napravim · несов. praviti','сделать','Napravio sam pogrešku.','Я сделал ошибку.'],
 ['gl','Быт и покупки','spavati','несов. · ja spavam','спать','Brat i sestra spavaju.','Брат и сестра спят.'],
-['gl','Быт и покупки','buditi se','несов. · ja se budim · сов. probuditi se','просыпаться','Budim se u sedam.','Я просыпаюсь в семь.'],
+['gl','Быт и покупки','buditi se','несов. · ja se budim · сов. probuditi se (перф. probudio se)','просыпаться','Budim se u sedam.','Я просыпаюсь в семь.',1],
+['gl','Быт и покупки','zaspati','сов. · ja zaspim · перф. zaspao · несов. zaspivati','заснуть','Zaspao sam u vlaku.','Я заснул в поезде.',1],
+['gl','Быт и покупки','nasloniti se','сов. · ja se naslonim · перф. naslonio se · na + A','опереться, прислониться','Naslonio se na zid.','Он прислонился к стене.',1],
+['gl','Быт и покупки','poništiti','сов. · ja poništim · имп. poništi · несов. poništavati','отменить, аннулировать; прокомпостировать (билет)','Poništi kartu čim uđeš u autobus.','Прокомпостируй билет, как только войдёшь в автобус.',1],
 ['gl','Быт и покупки','tuširati se','несов. · ja se tuširam','принимать душ','Tuširam se nakon treninga.','Принимаю душ после тренировки.'],
 ['gl','Быт и покупки','sjediti','несов. · ja sjedim','сидеть','Sjedimo na terasi.','Мы сидим на террасе.'],
 ['gl','Быт и покупки','pušiti','несов. · ja pušim','курить','Ne pušim već dvije godine.','Я не курю уже два года.'],
@@ -879,7 +887,7 @@ const W=[
 ['gl','Свойства и состояния','sadržavati','несов. · ja sadržavam','содержать (в себе)','Ovaj sok ne sadržava šećer.','Этот сок не содержит сахара.'],
 ['gl','Свойства и состояния','služiti','несов. · ja služim · za + A','служить; использоваться для чего-то','Čemu služi ovaj gumb?','Для чего эта кнопка?'],
 ['gl','Свойства и состояния','stajati','несов. · ja stojim · перф. stajao, stajala','стоять; стоить (о цене)','Stajao je na vratima i čekao.','Он стоял в дверях и ждал.',1],
-['gl','Свойства и состояния','obasjavati','несов. · ja obasjavam · 3 л. obasjava · сов. obasjati','освещать, озарять','Sunce obasjava more.','Солнце освещает море.',1],
+['gl','Свойства и состояния','obasjavati','несов. · ja obasjavam · 3 л. obasjava · сов. obasjati · прич. obasjan, obasjano','освещать, озарять','Sunce obasjava more.','Солнце освещает море.',1],
 ['gl','Свойства и состояния','ovisiti','несов. · ja ovisim · o + L','зависеть','Ovisi o mojem raspoloženju.','Зависит от моего настроения.'],
 ['gl','Свойства и состояния','štetiti','несов. · ja štetim · + D','вредить','Pušenje šteti zdravlju.','Курение вредит здоровью.'],
 ['gl','Свойства и состояния','eksplodirati','двувидовой · ja eksplodiram','взрываться, лопнуть','Balon je eksplodirao.','Воздушный шарик лопнул.'],
@@ -968,7 +976,9 @@ const W=[
 ['im','Город и транспорт','kazalište','ср. р. · мн. kazališta','театр','Večeras idemo u kazalište.','Сегодня вечером идём в театр.'],
 ['im','Город и транспорт','hotel','м. р. · мн. hoteli','отель, гостиница','Hotel je blizu plaže.','Отель рядом с пляжем.'],
 ['im','Город и транспорт','trgovina','ж. р. · мн. trgovine','магазин','Ona radi u velikoj trgovini.','Она работает в большом магазине.'],
-['im','Город и транспорт','dućan','м. р. · мн. dućani · = trgovina (разг.)','магазин, лавка','Idem u dućan po kruh.','Иду в магазин за хлебом.'],
+['im','Город и транспорт','dućan','м. р. · мн. dućani · = trgovina (разг.)','магазин, лавка','Idem u dućan po kruh.','Иду в магазин за хлебом.',1],
+['im','Город и транспорт','šalter','м. р. · мн. šalteri · L na šalteru','окошко, касса (в банке, на вокзале, почте)','Karte se kupuju na šalteru.','Билеты покупают в кассе.',1],
+['im','Город и транспорт','posjet','м. р. · мн. posjeti','визит, посещение','Hvala na posjetu!','Спасибо за визит!',1],
 ['im','Город и транспорт','tržnica','ж. р. · мн. tržnice','рынок','Subotom kupujemo voće na tržnici.','По субботам покупаем фрукты на рынке.'],
 ['im','Город и транспорт','izlog','м. р. · мн. izlozi','витрина','Haljina u izlogu je predivna.','Платье на витрине чудесное.'],
 ['im','Дом','kuća','ж. р. · мн. kuće','дом','Kod kuće sam.','Я дома.'],
@@ -1035,6 +1045,9 @@ const W=[
 ['im','Еда и посуда','vilica','ж. р. · мн. vilice','вилка','Treba mi vilica.','Мне нужна вилка.'],
 ['im','Еда и посуда','nož','м. р. · мн. noževi','нож','Nož je tup.','Нож тупой.'],
 ['im','Природа','svjetlost','ж. р. (на согласный) · G svjetlosti','свет','Svjetlost prolazi kroz prozor.','Свет проходит через окно.',1],
+['im','Природа','krajolik','м. р. · мн. krajolici','пейзаж, ландшафт','Krajolik je sasvim drugačiji.','Пейзаж совсем другой.',1],
+['im','Природа','ravnica','ж. р. · мн. ravnice','равнина','Slavonija je velika ravnica.','Славония — большая равнина.',1],
+['im','Природа','stijena','ж. р. · мн. stijene','скала','Popeo se na stijenu.','Он залез на скалу.',1],
 ['im','Природа','sunce','ср. р.','солнце','Danas sija sunce.','Сегодня светит солнце.'],
 ['im','Природа','nebo','ср. р.','небо','Nebo je plavo.','Небо голубое.'],
 ['im','Природа','more','ср. р. · L na moru','море','Ljeti smo na moru.','Летом мы на море.'],
@@ -1144,6 +1157,7 @@ const W=[
 ['pr','Свойства','sveobuhvatan','sveobuhvatna, sveobuhvatno','всеобъемлющий, исчерпывающий','Ovo je sveobuhvatan pregled gramatike.','Это полный обзор грамматики.'],
 ['pr','Свойства','fleksibilan','fleksibilna, fleksibilno','гибкий','Imam fleksibilno radno vrijeme.','У меня гибкий график.'],
 ['pr','Свойства','isti','ista, isto','тот же, одинаковый','Imamo isti mobitel.','У нас одинаковые телефоны.'],
+['pr','Свойства','drugačiji','drugačija, drugačije','другой, иной, не такой','Ovdje je sve drugačije.','Здесь всё по-другому.',1],
 ['pr','Свойства','različit','različita, različito · мн. različiti','разный, различный','Imamo različite ukuse.','У нас разные вкусы.'],
 ['pr','Свойства','posljednji = zadnji','posljednja = zadnja','последний','Ovo je zadnji vlak.','Это последний поезд.'],
 ['pr','Свойства','divlji','divlja, divlje','дикий','Kupali smo se na divljoj plaži.','Мы купались на диком пляже.'],
@@ -1164,6 +1178,7 @@ const W=[
 ['pr','Состояние и здоровье','zadovoljan','zadovoljna, zadovoljno','довольный','Zadovoljni smo stanom.','Мы довольны квартирой.'],
 ['pr','Состояние и здоровье','sretan','sretna, sretno','счастливый','Sretan rođendan!','С днём рождения!'],
 ['pr','Состояние и здоровье','gladan','gladna, gladno','голодный','Jesi li gladan?','Ты голоден?'],
+['pr','Состояние и здоровье','prehlađen','prehlađena, prehlađeno · сущ. prehlada','простуженный','Prehlađena sam, ostajem kod kuće.','Я простужена, остаюсь дома.',1],
 ['pr','Состояние и здоровье','bolestan ↔ zdrav','bolesna ↔ zdrava','больной ↔ здоровый','Danas sam bolestan.','Сегодня я болею.'],
 ['pr','Состояние и здоровье','mršav ↔ debeo','mršava ↔ debela','худой ↔ толстый','Mačak je postao debeo.','Кот растолстел.'],
 
@@ -1185,7 +1200,8 @@ const W=[
 ['pl','Место','gore ↔ dolje','наречия','наверху, вверх ↔ внизу, вниз','Stan je gore, na trećem katu.','Квартира наверху, на третьем этаже.'],
 ['pl','Место','lijevo ↔ desno','наречия','налево, слева ↔ направо, справа','Skrenite lijevo.','Поверните налево.'],
 ['pl','Место','blizu ↔ daleko','наречия · blizu + G','близко ↔ далеко','Hotel je blizu plaže.','Отель недалеко от пляжа.'],
-['pl','Место','natrag','наречие','назад, обратно','Vraćam se natrag za sat vremena.','Вернусь обратно через час.'],
+['pl','Место','natrag','наречие','назад, обратно','Vraćam se natrag za sat vremena.','Вернусь обратно через час.',1],
+['pl','Место','odozgo','наречие · ↔ odozdo','сверху','Odozgo je pogled predivan.','Сверху вид чудесный.',1],
 ['pl','Как?','brzo ↔ polako','наречия','быстро ↔ медленно','Govorite polako, molim.','Говорите медленно, пожалуйста.'],
 ['pl','Как?','odlično · izvrsno','наречия','отлично','Odlično govoriš hrvatski!','Ты отлично говоришь по-хорватски!'],
 ['pl','Как?','lijepo','наречие','красиво; хорошо','Lijepo pjevaš.','Ты красиво поёшь.'],
@@ -1195,6 +1211,7 @@ const W=[
 ['pl','Как?','zanimljivo','наречие','интересно','Bilo je jako zanimljivo.','Было очень интересно.'],
 ['pl','Как?','smiješno','наречие','смешно','To nije smiješno!','Это не смешно!'],
 ['pl','Как?','jedva','наречие','едва, с трудом, еле','Jedva sam stigao na vlak.','Я еле успел на поезд.',1],
+['pl','Как?','sasvim','наречие','совсем, совершенно; вполне','Sasvim sam zaboravio!','Я совсем забыл!',1],
 ['pl','Как?','jako','наречие','очень; сильно','Jako mi se sviđa.','Мне очень нравится.'],
 ['pl','Количество','puno = mnogo','наречия · + G','много','Imam puno posla.','У меня много работы.'],
 ['pl','Количество','nekoliko','+ G мн. ч.','несколько','Ostajemo nekoliko dana.','Мы остаёмся на несколько дней.'],
@@ -1207,10 +1224,12 @@ const W=[
 ['pl','Оценка и уступка','bar (barem)','частица','хотя бы, по крайней мере','Pročitaj bar jednu stranicu dnevno.','Читай хотя бы одну страницу в день.'],
 ['pl','Оценка и уступка','ipak','частица','всё-таки, тем не менее','Ipak dolazim.','Я всё-таки приду.'],
 ['pl','Вопросы','zašto','вопросительное наречие','почему, зачем','Zašto kasniš?','Почему ты опаздываешь?'],
+['pl','Вопросы','kamo','вопросительное наречие · ↔ gdje (где)','куда','Kamo ideš?','Куда ты идёшь?',1],
 
 ['mz','Притяжательные','njegov · njezin · njihov','njegova, njegovo · njezina · njihova','его · её · их','Njegova žena je iz Splita.','Его жена из Сплита.'],
 ['mz','Неопределённые','neki','neka, neko · мн. neki','какой-то, некоторый','Imate li neka pitanja?','У вас есть какие-нибудь вопросы?'],
 ['mz','Неопределённые','nešto','G nečega','что-то, что-нибудь','Želiš li nešto popiti?','Хочешь что-нибудь выпить?'],
+['pg','Место','među','+ I (gdje?) · + A (kamo?)','между, среди','Među nama, to nije dobra ideja.','Между нами, это не лучшая идея.',1],
 
 ['ve','Причина и следствие','jer','союз причины','потому что, так как','Ne dolazim jer sam bolestan.','Не приду, потому что болею.'],
 ['ve','Причина и следствие','pa','союз','и (затем); поэтому','Bio sam umoran, pa sam rano legao.','Я устал, поэтому рано лёг.'],
@@ -1218,6 +1237,7 @@ const W=[
 ['ve','Причина и следствие','da','союз','что; чтобы','Mislim da je to dobra ideja.','Думаю, что это хорошая идея.'],
 ['ve','Условие и уступка','ako','условный союз','если','Ako imaš vremena, dođi.','Если у тебя есть время, приходи.'],
 ['ve','Условие и уступка','iako','уступительный союз','хотя, несмотря на то что','Iako pada kiša, idemo u šetnju.','Хотя идёт дождь, мы идём гулять.'],
+['ve','Время','čim','союз времени','как только','Nazovi me čim stigneš.','Позвони мне, как только доберёшься.',1],
 ['ve','Противопоставление','nego','союз','а (после отрицания); чем (при сравнении)','Nije spor, nego brz. · Brži je nego ja.','Он не медленный, а быстрый. · Он быстрее, чем я.'],
 
 ['iz','Вежливость','izvoli · izvolite','ты · вы','пожалуйста (протягивая что-то); прошу; слушаю вас','Izvolite, vaša kava.','Пожалуйста, ваш кофе.'],
@@ -1339,12 +1359,12 @@ function route(){
 document.querySelector('nav.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;location.hash=b.dataset.v;scrollTo(0,0)});
 addEventListener('hashchange',route);
 const links=[...document.querySelectorAll('.side a')];
-const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+en.target.id;l.classList.toggle('on',on);if(on&&innerWidth<=900)l.scrollIntoView({block:'nearest',inline:'center'})})}})},{rootMargin:'-20% 0px -70% 0px'});
+const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+en.target.id;l.classList.toggle('on',on);if(on&&innerWidth<=900){const sd=$('side');sd.scrollTo({left:l.offsetLeft-sd.clientWidth/2+l.offsetWidth/2})}})}})},{rootMargin:'-20% 0px -70% 0px'});
 topics.forEach(id=>spy.observe($(id)));
 const up=$('up');
 const upShow=()=>{up.hidden=scrollY<400};
 addEventListener('scroll',upShow,{passive:true});upShow();
-up.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion:reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'})});
+up.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion:reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});try{if(location.hash&&location.hash!=='#rjecnik')history.replaceState(null,'','#gramatika')}catch(e){}});
 draw();route();
 }
 </script>
